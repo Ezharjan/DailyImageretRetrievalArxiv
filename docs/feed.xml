@@ -5,7 +5,7 @@
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/" rel="alternate" type="text/html" />
   <id>https://ezharjan.github.io/DailyImageRetrievalArxiv/</id>
-  <updated>2026-11-26T17:17:05Z</updated>
+  <updated>2026-11-29T16:31:39Z</updated>
   <author>
     <name>Image Retrieval arXiv Daily</name>
   </author>
@@ -1217,6 +1217,7 @@
     <title>Which Dwarf Is This? Doppeldwarf-306 and Near-Identical Instance Retrieval</title>
     <link href="https://arxiv.org/abs/2611.27490" rel="alternate" type="text/html" />
     <link href="https://arxiv.org/pdf/2611.27490" rel="related" type="application/pdf" title="PDF" />
+    <link href="https://github.com/turhancan97/doppeldwarf-306" rel="related" title="Code" />
     <published>2026-11-20T00:00:00Z</published>
     <updated>2026-11-23T00:00:00Z</updated>
     <author>
