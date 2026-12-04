@@ -5,11 +5,154 @@
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/" rel="alternate" type="text/html" />
   <id>https://ezharjan.github.io/DailyImageRetrievalArxiv/</id>
-  <updated>2026-12-03T08:11:05Z</updated>
+  <updated>2026-12-04T15:19:28Z</updated>
   <author>
     <name>Image Retrieval arXiv Daily</name>
   </author>
   <generator uri="https://github.com/Ezharjan/DailyImageRetrievalArxiv" version="2.0.0">daily_arxiv.py</generator>
+  <entry>
+    <id>https://arxiv.org/abs/2612.06162</id>
+    <title>E8Q: Near-Optimal Low-Bit Vector Quantization Leveraging E8 Lattice Geometry for Fast Vector Search</title>
+    <link href="https://arxiv.org/abs/2612.06162" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.06162" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-03T00:00:00Z</published>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <author>
+      <name>Shuhang Lu</name>
+    </author>
+    <author>
+      <name>Yitong Song</name>
+    </author>
+    <author>
+      <name>Pengcheng Zhang</name>
+    </author>
+    <author>
+      <name>Minghui Jiang</name>
+    </author>
+    <author>
+      <name>Jianliang Xu</name>
+    </author>
+    <author>
+      <name>Xuanhe Zhou</name>
+    </author>
+    <author>
+      <name>Fan Wu</name>
+    </author>
+    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
+    <summary type="text">Vector quantization is widely used in vector search systems to reduce storage and computation costs by encoding high-dimensional vectors into compact representations. However, existing quantizers fail to simultaneously provide (1) training-free joint multi-dimensional codebooks, (2) high quantization similarity with strong optimality guarantees, (3) unbiased and FastScan-friendly distance estimation with tight error bounds, and (4) native sub-bit compression. In particular, they are mainly designed for high-accuracy vector quantization using multiple bits per dimension (bpd) and generally cannot operate below 1 bpd. To address these limitations, we propose E8Q, a low-bit directional quantizer based on the roots of the E8 lattice that addresses all four aspects. For codebook design, it uses a geometrically well-distributed E8 root codebook to quantize each 8D subvector, enabling high-quality 1-bit quantization without training. For theoretical guarantees, we prove that its expected quantization similarity reaches 0.825, the highest known for 1-bit quantizers and at least 95.26% of the global optimum. For search performance, E8Q provides unbiased distance estimates with a provably tight error bound. We further develop E8Q-FS, a FastScan-friendly variant enabling parallel lookups on SIMD-register-resident tables. For compression, E8Q uses block-wise codeword selection to natively support bit rates as low as 0.5 bpd while limiting quantization-quality loss. Experiments show that E8Q can improve query throughput by up to 77.8% over the strongest baselines at 99.07% recall. At 0.5 bpd, E8Q improves the achievable recall by up to 10.83%.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.05599</id>
+    <title>Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning</title>
+    <link href="https://arxiv.org/abs/2612.05599" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.05599" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-03T00:00:00Z</published>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <author>
+      <name>Yicong Wu</name>
+    </author>
+    <author>
+      <name>Mingyuan Li</name>
+    </author>
+    <author>
+      <name>Hans Moen</name>
+    </author>
+    <author>
+      <name>Shaoxiong Ji</name>
+    </author>
+    <category term="cross-modal-retrieval" label="Image-Text &amp; Cross-Modal Retrieval" />
+    <summary type="text">Interactive reasoning over gigapixel whole-slide images (WSIs) requires agents to seek visual evidence across vast regions and make decisions through multiple interactions. Training such agents is challenging, as coordinate-based navigation requires models to jointly handle spatial localization and diagnostic reasoning, with localization errors potentially affecting subsequent decisions. Meanwhile, teacher-trajectory imitation provides limited supervision for the states students encounter. We introduce STAGER (Student-state Training with Aligned Guidance for Evidence-Grounded Reasoning), a student-state-aligned training framework that decouples spatial retrieval from agent reasoning through a frozen vision-language retriever. Rather than imitating complete teacher trajectories, STAGER provides guidance from a stronger teacher at student-visited states, followed by outcome-based reinforcement learning. Across five WSI tasks, STAGER's student-state supervision outperforms teacher-trajectory imitation on both 9B and 4B agents. With subsequent GRPO refinement, STAGER achieves up to 44.77% Macro accuracy for a 9B agent (vs. 35.25% untuned), comparable to an unadapted 35B agent (44.99%) under the same retrieval interface. Behavioral and fixed-evidence analyses further suggest that these gains extend beyond evidence selection to more effective reasoning and decision-making from visual observations.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.04930</id>
+    <title>ObliqueLoc: Continuous Oblique-View UAV Geo-Localization Using a Georeferenced 2D Map</title>
+    <link href="https://arxiv.org/abs/2612.04930" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.04930" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-03T00:00:00Z</published>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <author>
+      <name>Yu Liu</name>
+    </author>
+    <author>
+      <name>Xiaoran Zhang</name>
+    </author>
+    <author>
+      <name>Kejie Li</name>
+    </author>
+    <author>
+      <name>Huaxin Xiao</name>
+    </author>
+    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
+    <summary type="text">Continuous geo-localization of oblique-view UAV imagery is challenging when a reference map provides horizontal coordinates but no landmark elevations. We present ObliqueLoc, a framework that estimates horizontal position and heading from monocular image sequences using a georeferenced 2D map without map-side elevation or a preconstructed 3D reference model. Given calibrated camera intrinsics, pitch and roll, relative height, and an initial geographic prior, ObliqueLoc reconstructs local geometry from overlapping image windows and aligns its horizontal projection with the map to recover metric scale and an initial global trajectory. It then refines horizontal position and heading through bearing constraints that do not require reconstructed landmark depths. An uncertainty-aware temporal estimator connects successive windows, guides map search, and propagates estimates when visual updates are unavailable. We also introduce ObliqueUAV, a real-world benchmark comprising 139 trajectories and 145,166 sampled frames with frame-level reference poses. Experiments on MovingDrone and ObliqueUAV evaluate localization accuracy and output continuity. On ObliqueUAV, the proposed method achieves 100% valid-output coverage and a median horizontal error of 3.386 m. These results support map-referenced localization without map-side elevation, while highlighting limitations in heading accuracy and computational cost.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.04681</id>
+    <title>Remembering Faces for Long-Range Human Tracking</title>
+    <link href="https://arxiv.org/abs/2612.04681" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.04681" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <author>
+      <name>Václav Knapp</name>
+    </author>
+    <author>
+      <name>Neerja Thakkar</name>
+    </author>
+    <author>
+      <name>Jitendra Malik</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">Multi-person tracking in long, edited video is a problem of identity rather than motion. Modern trackers propagate identities through spatiotemporal continuity, and do so well; but every shot boundary and every long absence severs that thread, and the tracker must then answer not where a person will be, but who they are. We present PHALP++, an extension of the PHALP 3D human tracker with three additions: a face identity cue in the association cost; a persistent per-identity memory of the clearest faces and the most recent body appearances; and a memory decision stage, invoked at shot boundaries and re-identifications, in which a learned reader weighs the whole memory of every candidate while a transparent rule bounds which links it may make. On a TV series and two feature films, PHALP++ keeps identities far more consistently than recent end-to-end trackers (strict IDF1 77.8 vs. 30.9 on The Big Bang Theory, 78.2 vs. 59.1 on Hannah and Her Sisters, 36.1 vs. 12.1 on Titanic), exceeds a SAM 3 oracle prompted with ground-truth identities on two of the three, and remains the best non-oracle method on PoseTrack21.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.04601</id>
+    <title>The Illusion of Test-Time Reasoning in Multimodal Retrieval</title>
+    <link href="https://arxiv.org/abs/2612.04601" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.04601" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <author>
+      <name>Jianrui Zhang</name>
+    </author>
+    <author>
+      <name>Anirudh Sundara Rajan</name>
+    </author>
+    <author>
+      <name>Brandon Han</name>
+    </author>
+    <author>
+      <name>Soochahn Lee</name>
+    </author>
+    <author>
+      <name>Sukanta Ganguly</name>
+    </author>
+    <author>
+      <name>Yong Jae Lee</name>
+    </author>
+    <category term="video-retrieval" label="Video &amp; Text-Video Retrieval" />
+    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
+    <summary type="text">Reasoning embedders generate a chain of thought before producing a multimodal embedding, and report gains on benchmarks such as MMEB-V2 and RMIR at a large training and inference cost. We ask where these gains come from, and whether they are truly significant. Across five open reasoning embedders and all MMEB-V2 tasks, we compare each checkpoint with and without its own reasoning. The gains are small and concentrated in Video and Moment Retrieval, and a training-free mean-centering of the embeddings removes a large part of them: they are statistically significant for only three of the five models before centering and for two after. Centering helps most on video and on tasks outside the models' training data, where a shared offset in the embeddings favors frequent candidates over the correct ones. We find that removing the reasoning trace costs little, showing how models read their reasoning but do not strictly need it. Feeding the embedders short text in place of reasoning, on the other hand, consistently outperforms their own reasoning at a fraction of the inference cost. Our analysis shows why: the embedding token relies on the input rather than on the trace, and the trace matters mainly through the information it carries about the answer. The benefit seems to lie mostly in how these models are trained instead of their test-time reasoning traces.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.04567</id>
+    <title>SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees</title>
+    <link href="https://arxiv.org/abs/2612.04567" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.04567" rel="related" type="application/pdf" title="PDF" />
+    <link href="https://github.com/xuefeng-xu/sprint" rel="related" title="Code" />
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <author>
+      <name>Xuefeng Xu</name>
+    </author>
+    <author>
+      <name>Graham Cormode</name>
+    </author>
+    <author>
+      <name>Hakan Ferhatosmanoglu</name>
+    </author>
+    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
+    <summary type="text">Vector search is a core operation in systems for recommendation and retrieval-augmented generation, but query embeddings can reveal sensitive information. Private vector search must hide not only the query itself but also the data-dependent search path, while keeping retrieval accurate and affordable at scale. Existing private vector search methods either incur high server-side computation, require many rounds of client-server interaction, or suffer from poor retrieval quality. We present SPRINT, a private-search framework that treats search as a sequence of fixed-size retrieval steps: the server privately returns candidates, while the client scores them and chooses what to explore next. This separation lets the client make query-dependent search decisions without exposing them to the server. SPRINT realizes this design with a balanced hierarchy whose levels can be retrieved independently using private information retrieval (PIR), with sibling vectors packed to reduce PIR work. The hierarchy supports progressive results and a tunable logarithmic number of rounds, while total server-side computation is sublinear in the database size, without an additional multiplicative dependence on the number of rounds. SPRINT also shares retrieved candidates across a batch of queries, reducing amortized server computation. Experiments on real-world datasets show significantly improved accuracy-efficiency trade-offs over existing methods and substantial benefits from batched query processing.</summary>
+  </entry>
   <entry>
     <id>https://arxiv.org/abs/2612.04324</id>
     <title>Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching</title>
@@ -3679,161 +3822,5 @@
     </author>
     <category term="video-retrieval" label="Video &amp; Text-Video Retrieval" />
     <summary type="text">Unmanned aerial vehicle video-text retrieval (UAV-TVR) requires matching language to both scene context and subtle object changes. A harbor-layout query relies on global scene context, whereas a departing-vessel query requires local functional cues and motion states. Existing benchmarks provide diverse aerial descriptions but give limited attention to distinct evidence needs within the same video. We introduce AirVT-15k, a benchmark of 15,504 UAV videos and 155,040 captions, with ten complementary bilingual captions per video describing scenes, object states, and temporal changes. We also propose AirFocus-CST, which selects query-relevant frames and patches, encodes temporal feature differences, and combines coarse-to-fine interaction (CFI) with optimal-transport alignment (OTA). Average mean recall reaches 63.67% on AirVT-15k and 24.41% on CapERA, improving over the strongest baselines by 2.96 and 1.91 percentage points, respectively. The dataset and code are available at https://chenxi000233.github.io/AirVT-15k-site/.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.30314</id>
-    <title>SafeRank-ReID: Candidate-Conditioned Re-Ranking under Identity Conflicts for Multimodal Person Re-Identification</title>
-    <link href="https://arxiv.org/abs/2611.30314" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.30314" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <author>
-      <name>Yizhi Wang</name>
-    </author>
-    <author>
-      <name>Zixuan Li</name>
-    </author>
-    <author>
-      <name>Zhuwen Chen</name>
-    </author>
-    <author>
-      <name>Feiwei Qin</name>
-    </author>
-    <category term="re-identification" label="Person &amp; Object Re-Identification" />
-    <summary type="text">Multimodal Person Re-Identification (ReID) exploits complementary identity cues from different sensing modalities to mitigate the performance degradation caused by challenging imaging conditions. Existing methods typically estimate Modality Reliability at the query level, making it difficult to identify conflicting inputs that retain normal visual quality but correspond to an incorrect identity. Such inputs may receive high confidence, promote irrelevant gallery candidates, and lead to negative fusion. To address this issue, we propose SafeRank-ReID, a candidate-conditioned safe re-ranking framework for Multimodal Person Re-Identification (ReID). To capture the varying support of the same modality for different candidates, we introduce a candidate-conditioned evidence arbitration mechanism that integrates unimodal retrieval evidence, input quality, and cross-modal consistency to estimate trust and conflict logits for each modality-candidate pair. Together, these logits contribute to the normalized modality weights, allowing support strength to vary across modalities and candidates while reducing the contribution of potentially unreliable evidence. A candidate-set refinement module subsequently applies self-attention to jointly model candidate representations and predicts residual scores from their competitive relations, thereby refining the initial fused ranking. For fusion results that remain uncertain after refinement, a query-level fallback gate estimates an interpolation coefficient from the overall conflict level and cross-modal uncertainty, adaptively combining the fused scores with those of the most reliable unimodal branch. Experiments on RGBNT201 and MSVR310 show that SafeRank-ReID maintains competitive clean-input retrieval while improving robustness to Identity Conflicts across person and vehicle benchmarks.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.30278</id>
-    <title>RigidAnchor: Cross-View Geo-Localization for UAV via Iterative Planar Rigid Alignment</title>
-    <link href="https://arxiv.org/abs/2611.30278" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.30278" rel="related" type="application/pdf" title="PDF" />
-    <link href="https://github.com/wwsource/RigidAnchor" rel="related" title="Code" />
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <author>
-      <name>Bo Wang</name>
-    </author>
-    <author>
-      <name>Dekang Zhu</name>
-    </author>
-    <author>
-      <name>Jian Li</name>
-    </author>
-    <author>
-      <name>Zhipeng Meng</name>
-    </author>
-    <author>
-      <name>Bo Wang</name>
-    </author>
-    <author>
-      <name>Dewen Hu</name>
-    </author>
-    <category term="image-retrieval" label="Image Retrieval &amp; Visual Search" />
-    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
-    <summary type="text">A UAV that flies without GNSS has to estimate its absolute position and heading without any external signal. Most existing methods for UAV-to-satellite cross-view geo-localization (U-S CVGL) treat the task as image retrieval: they compress the UAV image and each satellite tile into separate descriptors, rank the tiles by their similarity, and return the center of the best tile. The output can therefore only lie on a pre-defined grid, its accuracy is limited by the tile size, and no heading is produced. Regressing the pose in a single pass removes the grid, but it leaves no chance to correct the estimate afterwards. We observe that satellite tiles are not independent samples. They are laid on the map at a fixed spacing, scale and orientation, so neighboring tiles join into one continuous satellite block with a consistent metric, and a nadir UAV view of that block differs from it by a planar rigid transform only, i.e. a 2D translation plus an in-plane rotation. We therefore reformulate U-S CVGL as solving for this transform between two images of different sizes. Position and heading then become parts of one geometric quantity, and the accuracy is no longer limited by the tile grid. We propose RigidAnchor, which solves the transform iteratively. The network encodes the two images and builds a multi-level correlation pyramid between them. At each iteration, it indexes the pyramid with every aerial cell carried through the current estimate, pools the descriptors of all cells into one hidden state, and lets two decoupled heads predict a translation increment and a rotation increment, the latter being composed rather than added. On Bearing-UAV-90K, the cross-view mean errors are 78.6% lower in position and 69.7% lower in heading than Bearing-UAV, and HSR@15 increases by 19.06 points. Code is available at https://github.com/wwsource/RigidAnchor.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.30142</id>
-    <title>Separating Protocol Effects from Spatio-Temporal Evidence in Person Re-Identification Re-Ranking</title>
-    <link href="https://arxiv.org/abs/2611.30142" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.30142" rel="related" type="application/pdf" title="PDF" />
-    <link href="https://github.com/rizalfanex/spatiotemporal-bayesian-reid" rel="related" title="Code" />
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <author>
-      <name>Mochamad Rizal Fauzan</name>
-    </author>
-    <author>
-      <name>Doan Pham Thao Nhu</name>
-    </author>
-    <author>
-      <name>Jeslin Konthoujam</name>
-    </author>
-    <author>
-      <name>Purit Hongjirakul</name>
-    </author>
-    <author>
-      <name>Lakshay Chawla</name>
-    </author>
-    <category term="re-identification" label="Person &amp; Object Re-Identification" />
-    <summary type="text">Spatio-temporal priors re-rank person re-identification matches using the camera pair and the time gap, and are reported to add large gains on Market-1501. We ask how much of such a gain encodes the evaluation protocol rather than learned spatio-temporal evidence. Starting from a course-project re-ranker that adds log camera-transition and log time-gap terms to cosine similarity, we train a strong ResNet-50 baseline (Rank-1 94.3 %, mAP 86.2 % over three seeds), choose the fusion weights on an identity-disjoint validation split and evaluate on the official test set with control priors. The repository form adds 2.30 mAP points, but a one-parameter penalty on same-camera pairs alone adds 2.19: the protocol never places a true match in the query's camera, so the penalty removes distractors for free. The time term of that form is almost unused; a pair-level diagnostic traces this to its modelling the time gap given a match without dividing by the gap distribution of all candidate pairs. A likelihood-ratio prior adds 4.04 points without the penalty and 5.62 with it; shuffling the time stamps removes the extra gain, so about 3.43 points are tied to identity. The prior fixes the first-ranked match of 4.2 % of the queries and breaks it for 0.1 %. The gain shrinks as the visual baseline improves (11.9 to 5.62 points between a 70.5 % and a 86.2 % mAP model) and concentrates on queries whose true matches share the query's video sequence. The study covers one dataset, one backbone and three seeds.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.30069</id>
-    <title>Pixel as the Common Language: Unified Multimodal Embedding via Visual Rendering</title>
-    <link href="https://arxiv.org/abs/2611.30069" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.30069" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <author>
-      <name>Xu Yuan</name>
-    </author>
-    <author>
-      <name>Pangjing Wu</name>
-    </author>
-    <author>
-      <name>Wenqi Fan</name>
-    </author>
-    <author>
-      <name>Qing Li</name>
-    </author>
-    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
-    <summary type="text">Multimodal embedding models map heterogeneous inputs into a shared representation space, yet text-only, image-only, and composed inputs are still presented in distinct formats and follow different routes through the model. This fragmentation prevents heterogeneous tasks from jointly optimizing the same end-to-end encoding process, limiting supervision transfer across input configurations. To address this issue, we propose unification before encoding and instantiate this paradigm in RenderEmbed. The framework uses Visual Substrate Rendering to convert heterogeneous inputs into a common visual substrate for encoding with a VLM. From the resulting visual tokens, Progressive Hierarchical Anchor Encoding produces compact retrieval representations by interleaving learnable anchors and fusing their states across layers, retaining broad context and fine-grained cues. Interventional Rendering Learning trains these representations to remain sensitive to content changes and stable across rendering variations through complementary semantic and rendering interventions. Extensive experiments on MMEB and ViDoRe v2, spanning diverse retrieval tasks, show that RenderEmbed outperforms prior state-of-the-art models at the same scale and exhibits strong out-of-domain generalization. Compared with MetaEmbed, RenderEmbed improves MMEB Overall Precision@1 by 1.7 points, with a larger 2.1-point gain on out-of-domain tasks. Transfer and scaling analyses further show that a shared visual pathway enables more effective learning from heterogeneous supervision.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.30055</id>
-    <title>Bi-Refine: Semantic Verification-Guided Progressive Refinement for Moment Retrieval</title>
-    <link href="https://arxiv.org/abs/2611.30055" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.30055" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <author>
-      <name>Mengnan Liu</name>
-    </author>
-    <author>
-      <name>Sanping Zhou</name>
-    </author>
-    <author>
-      <name>Kun Xia</name>
-    </author>
-    <author>
-      <name>Jiaxuan Lin</name>
-    </author>
-    <author>
-      <name>Yuxuan Wu</name>
-    </author>
-    <author>
-      <name>Gang Hua</name>
-    </author>
-    <category term="video-retrieval" label="Video &amp; Text-Video Retrieval" />
-    <summary type="text">Moment Retrieval (MR) aims to identify the temporal segment in an untrimmed video that corresponds to a natural language query. Existing approaches commonly refine temporal predictions within the localization pathway, without explicitly verifying candidate-level semantic consistency. Moreover, directly reusing semantic scores as feedback can cause over-correction when the verification signal is unreliable. To address these issues, we propose Bi-Refine, a semantic verification-guided progressive refinement framework that formulates MR as a closed-loop verification-and-refinement process. A Heuristic Localization Branch first generates candidate moments, while a Semantic Verification Branch evaluates their query consistency in a semantically enriched latent space. Query supervision further trains the verifier with the same candidate moment but different queries, encouraging it to distinguish the matched query from semantically similar mismatched queries. The resulting verification features are incorporated into a Progressive Refinement Loop that updates both query representations and multimodal features. To suppress potentially harmful updates, a lightweight reliability estimator gates query updates and reweights candidate contributions in feature feedback. A convergence-based adaptive stopping strategy additionally terminates unnecessary refinement during inference. Experiments on three standard MR benchmarks demonstrate the effectiveness and state-of-the-art performance of our method.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.30040</id>
-    <title>Teaching How to Reason, Beyond What to Answer: Evidence-Faithful On-Policy Distillation for streaming video understanding</title>
-    <link href="https://arxiv.org/abs/2611.30040" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.30040" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <author>
-      <name>Mengnan Liu</name>
-    </author>
-    <author>
-      <name>Sanping Zhou</name>
-    </author>
-    <author>
-      <name>Kun Xia</name>
-    </author>
-    <author>
-      <name>Jiaxuan Lin</name>
-    </author>
-    <author>
-      <name>Gang Hua</name>
-    </author>
-    <author>
-      <name>Le Wang</name>
-    </author>
-    <category term="video-retrieval" label="Video &amp; Text-Video Retrieval" />
-    <summary type="text">Moment Retrieval (MR) aims to localize the temporal segment in a video that corresponds to a given textual description. However, a textual query often provides only a sparse semantic description of the target event, whereas the video contains rich and fine-grained visual variations. This mismatch creates an inherent gap between textual semantics and visual content, making a single textual input insufficient for precise cross-modal alignment. As a result, when multiple temporally adjacent or semantically similar segments exist, the model may struggle to distinguish the target moment from confusing candidates. To address this challenge, we propose a Multi-Perspective Auxiliary Representation (MPAR) framework, which aims to bridge this alignment gap by enriching a single textual input with complementary visual cues from multiple perspectives. Specifically, MPAR consists of three key components: (1) Auxiliary Representation Initialization (ARI) constructs multiple learnable representation slots from the original query, preserving the query intent while preparing flexible carriers for subsequent visual cue injection; (2) Visual-Induced Semantic Structuring (VISS) injects target-specific visual attributes into each representation while preserving semantic coherence with the original query; and (3) Multi-Perspective Semantic Aligner (MPSA) aligns each auxiliary representation with corresponding video regions to enhance discriminative localization. By constructing multi-perspective auxiliary representations and guiding the model to attend to relevant visual regions across these representations, our model achieves more accurate moment localization. Extensive experiments on MR benchmarks demonstrate that our MPAR outperforms state-of-the-art methods, validating the effectiveness of MPAR.</summary>
   </entry>
 </feed>
