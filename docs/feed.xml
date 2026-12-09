@@ -5,11 +5,318 @@
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/" rel="alternate" type="text/html" />
   <id>https://ezharjan.github.io/DailyImageRetrievalArxiv/</id>
-  <updated>2026-12-08T19:00:09Z</updated>
+  <updated>2026-12-09T21:39:16Z</updated>
   <author>
     <name>Image Retrieval arXiv Daily</name>
   </author>
   <generator uri="https://github.com/Ezharjan/DailyImageRetrievalArxiv" version="2.0.0">daily_arxiv.py</generator>
+  <entry>
+    <id>https://arxiv.org/abs/2612.13404</id>
+    <title>PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding</title>
+    <link href="https://arxiv.org/abs/2612.13404" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.13404" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Guoyang Xia</name>
+    </author>
+    <author>
+      <name>Kun Peng</name>
+    </author>
+    <author>
+      <name>Zeyu Liao</name>
+    </author>
+    <author>
+      <name>Chenbo Lü</name>
+    </author>
+    <author>
+      <name>Haofu Yu</name>
+    </author>
+    <author>
+      <name>Shuwen Zhang</name>
+    </author>
+    <author>
+      <name>Yueyan Li</name>
+    </author>
+    <author>
+      <name>Haibo Wang</name>
+    </author>
+    <author>
+      <name>Dapeng Li</name>
+    </author>
+    <author>
+      <name>Zundi Ke</name>
+    </author>
+    <author>
+      <name>Mengke Cui</name>
+    </author>
+    <author>
+      <name>Guanlin Li</name>
+    </author>
+    <author>
+      <name>Hongjin Ji</name>
+    </author>
+    <author>
+      <name>Luoyang Sun</name>
+    </author>
+    <author>
+      <name>Fengfa Li</name>
+    </author>
+    <author>
+      <name>Lei Ren</name>
+    </author>
+    <author>
+      <name>Xiaojie Wang</name>
+    </author>
+    <author>
+      <name>Caixia Yuan</name>
+    </author>
+    <author>
+      <name>Fangxiang Feng</name>
+    </author>
+    <category term="video-retrieval" label="Video &amp; Text-Video Retrieval" />
+    <summary type="text">Reliable real-world benchmarking of vision-language-action (VLA) policies requires not only standardized task scenes, but also reproducible physical transitions and validated process assessment. We present PrototypeBench (PBench), a manipulation benchmarking platform integrating modular 3D-printed task fixtures, an automated tray-based scene-switching mechanism verified at 100% reliability over 180 consecutive exchanges, and rule-grounded process assessment of execution videos. PBench-VLA spans nine tasks across four scene families, scoring weighted partial credit, procedural rule compliance, and multi-stage prerequisites. Evaluating five VLA policies over 135 real-world trials reveals pronounced task-dependent variation, with normalized credit ranging from 19.91% to 64.44%, alongside recurring violations of non-target constraints and subtask boundaries. Across 675 multi-seed trials in corresponding MuJoCo scenes, simulation scores correlate positively with physical performance at r = 0.81 and preserve coarse capability tiers, yet exhibit fine-grained rank inversions, underscoring the necessity of physical testing. PBench-VLM evaluates whether vision-language models (VLMs) can reliably judge robot execution across supplied clips, endpoint prerequisites, and unsegmented videos. On fixed-evidence benchmarks, one-shot Qwen3.8-27B achieves 72.68% joint action-attribute accuracy and 77.34% prerequisite accuracy, whereas full-video retrieval across 215 episodes yields only 25.09% localization recall and 17.31% joint recall at temporal IoU 0.5, with zero dangerous-event recovery. Together, these findings underscore current gaps in policy compliance and automated video judging, and offer a practical, reproducible testbed for advancing real-world robot evaluation.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.13078</id>
+    <title>BiggerGeoSound: Scaling and Rethinking Bioacoustic Cross-View Geo-Localization</title>
+    <link href="https://arxiv.org/abs/2612.13078" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.13078" rel="related" type="application/pdf" title="PDF" />
+    <link href="https://github.com/Strolchii/Spectrum4Geo" rel="related" title="Code" />
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Robin-Nico Kampa</name>
+    </author>
+    <author>
+      <name>Fabian Deuser</name>
+    </author>
+    <author>
+      <name>Konrad Habel</name>
+    </author>
+    <author>
+      <name>Anna Bößendörfer</name>
+    </author>
+    <author>
+      <name>Tobias Hallmen</name>
+    </author>
+    <author>
+      <name>Norbert Oswald</name>
+    </author>
+    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
+    <summary type="text">Sound carries rich geographic information - acoustic patterns correlate with environments, making audio a natural cue for geo-localization. While this task may never be solved at high precision, deep learning approaches enable soundscape mapping for urban planning, noise monitoring, and biodiversity assessment. To advance sound-driven cross-view geo-localization and soundscape mapping, especially for biodiversity assessment, we introduce the BiggerGeoSound dataset, new continent-aware metrics, and our Spectrum4Geo approach. BiggerGeoSound comprises over 1.47 million recordings totaling more than 14,000 hours of audio, with an emphasis on animal vocalizations drawn from over 1.28 million observations. Our continent-aware metrics reveal continent-level bias in the model's retrieval behavior. This matters for sound-driven geo-localization, where such bias can be amplified by the task's high uncertainty. Spectrum4Geo avoids textual metadata and modality-specific branches by using a shared-weight Vision Transformer trained with contrastive learning to align mel-spectrograms and overhead imagery. Its spectrogram chunking strategy supports variable-length audio in training and evaluation, with the largest retrieval gains on long recordings. Spectrum4Geo achieves state-of-the-art retrieval on GeoSound without metadata and even surpasses metadata-based approaches on SoundingEarth. Altogether, our contributions form a continent-aware framework for sound-driven cross-view geo-localization and large-scale soundscape mapping. We demonstrate its soundscape mapping potential, including a showcase distinguishing acoustically similar sister species, while the metrics provide new insights into geographic bias. Our code, model weights and dataset metadata are publicly available at https://github.com/Strolchii/Spectrum4Geo.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12777</id>
+    <title>SPAN: Salient Point-Guided Supervision for Zero-Shot Video Moment Retrieval</title>
+    <link href="https://arxiv.org/abs/2612.12777" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.12777" rel="related" type="application/pdf" title="PDF" />
+    <link href="https://github.com/ticatt/SPAN" rel="related" title="Code" />
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Wenjie Peng</name>
+    </author>
+    <author>
+      <name>Quhui Ke</name>
+    </author>
+    <author>
+      <name>Yikai Li</name>
+    </author>
+    <author>
+      <name>Lei Sun</name>
+    </author>
+    <author>
+      <name>Shuangping Huang</name>
+    </author>
+    <category term="video-retrieval" label="Video &amp; Text-Video Retrieval" />
+    <summary type="text">Zero-Shot Video Moment Retrieval (ZSVMR) aims to localize query-relevant moments in raw videos without manual temporal annotations for training. Existing approaches typically exploit vision-language models (VLMs) to generate pseudo temporal boundaries for training or to perform dense frame-level similarity matching at inference. Both paradigms require fine-grained temporal signals from VLMs despite their limited ability to model inter-frame relations, yielding noisy supervision or inefficient matching. In this work, we revisit what VLMs can reliably contribute to ZSVMR and propose the Salient Point-guided Alignment Network (SPAN). Our key insight is that, while VLMs struggle to infer complete moment boundaries from temporal transitions, they are better suited to identifying representative timestamps and capturing their visual semantics. SPAN therefore shifts the supervisory interface from noisy pseudo intervals to more reliable point-caption pairs. Specifically, its Salience-Aware Point Miner identifies salient timestamps and captions them to form point-caption pairs; its Temporal-Semantic Point Refiner refines these pairs through semantics-preserving linguistic alignment and intra-video temporal consolidation; and its Point-Guided Localization Module transfers the refined pairs as temporal and semantic priors to a weakly supervised localizer, which predicts complete intervals. Experiments on Charades-STA and ActivityNet Captions demonstrate the effectiveness of SPAN and validate the benefit of pseudo-point supervision for ZSVMR. Codes are available at https://github.com/ticatt/SPAN</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12714</id>
+    <title>Journey Dataset: Connecting Scenes and Motion Along a 400km Walk</title>
+    <link href="https://arxiv.org/abs/2612.12714" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.12714" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Nedko Savov</name>
+    </author>
+    <author>
+      <name>Sombit Dey</name>
+    </author>
+    <author>
+      <name>Lorenzo Venturoli</name>
+    </author>
+    <author>
+      <name>Danda Pani Paudel</name>
+    </author>
+    <author>
+      <name>Xi Wang</name>
+    </author>
+    <author>
+      <name>Luc Van Gool</name>
+    </author>
+    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
+    <summary type="text">Understanding and modeling the real world from the perspective of a moving observer is a key aspect of spatial intelligence. These capabilities enable intelligent systems to locate themselves, navigate their surroundings, and predict the consequences of actions. Three dataset properties are particularly important in this setting: diversity in scenes and motion supports generalization, scale in spatial and temporal coverage supports learning and testing over extended environments and trajectories, and spatiotemporal alignment connects the observer's view and motion to the surrounding scene. Yet, existing datasets remain limited in meeting all three requirements together. Addressing these requirements calls for capturing diverse motion and surroundings over hundreds of kilometers and many hours. We take on this challenge with motion-rich on-foot exploration in varied urban and natural environments beyond roads. We design a low-cost, lightweight rig and collect Journey, to our knowledge the first large-scale pedestrian dataset pairing egocentric video with synchronously captured $360^\circ$ panoramas. Journey contains 103 hours of video, 37K high-resolution panoramas and 430 km of GPS track along a single diverse route, on and off roads. We further design a processing pipeline to align the sensor streams through dedicated temporal synchronization and spatial registration. We demonstrate Journey in three applications. In world models, Journey enables video generation in real places on long unseen trajectories. SLAM evaluations assess long-horizon and terrain-dependent performance. Geolocalization evaluations expose road and urban biases, which training on Journey reduces. We will release anonymized data and code at https://www.journey.insait.ai.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12639</id>
+    <title>Poisoning Multimodal RAG Through Visual Content Alone: Attacks, Analysis, and Defenses</title>
+    <link href="https://arxiv.org/abs/2612.12639" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.12639" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Rujin Liang</name>
+    </author>
+    <author>
+      <name>Siyuan Chen</name>
+    </author>
+    <author>
+      <name>Zhongpu Chen</name>
+    </author>
+    <author>
+      <name>Zhenzhu Chen</name>
+    </author>
+    <author>
+      <name>Zhi-Jie Wang</name>
+    </author>
+    <author>
+      <name>Yu Zhao</name>
+    </author>
+    <author>
+      <name>Yuhao Lei</name>
+    </author>
+    <author>
+      <name>Xin Miao</name>
+    </author>
+    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
+    <category term="visual-document-retrieval-rag" label="Visual Document Retrieval &amp; Multimodal RAG" />
+    <summary type="text">Multimodal retrieval-augmented generation (RAG) is vulnerable to visual knowledge poisoning when retrieved images misrepresent query-relevant facts. Prior work on multimodal RAG poisoning largely targets these systems through textual payloads, such as manipulated captions or text embedded in images, and reports aggregate attack success rates (ASRs), which obscure how often poisoned evidence overturns otherwise correct answers. Meanwhile, existing image factuality benchmarks overlook how entity and question context shape judgments. To this end, we present Vis-Poison, a novel purely visual knowledge poisoning attack, together with a knowledge-aware evaluation that defines two knowledge regimes based on whether the generator answers correctly without retrieval. To assess how well multimodal large language models (MLLMs) detect visual misinformation, we introduce the Visual Evidence Factuality Benchmark (VEF-Bench), comprising 1,260 factual--counterfactual image pairs, and evaluate MLLMs under progressively richer entity and question context. Building on this capability, we propose a defense that screens retrieved images for factual errors before generation. On two 30K-entry knowledge bases, black-box end-to-end ASRs range from 53.2% to 59.7%, reaching 76.6% in evaluated gray-box settings; given poisoned images, all five black-box generators yield the attacker-desired answer on over 60% of questions answered correctly without retrieval. Across six MLLMs, incorporating entity names and questions raises average visual factuality F1 from 27.1% to 47.6%. Applying this context-aware screening reduces average end-to-end ASR from 56.0% to 33.3%. These findings expose a substantial gap between consuming visual knowledge and verifying its factuality, highlighting visual factual discernment as critical for secure multimodal RAG.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12596</id>
+    <title>Useful Complementarity in Vehicle Re-Identification: Accuracy and Computational Cost</title>
+    <link href="https://arxiv.org/abs/2612.12596" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.12596" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Yu Wang</name>
+    </author>
+    <author>
+      <name>HongYu Yang</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">Vehicle re-identification must distinguish visually similar vehicles despite changes in viewpoint and illumination. Combining several feature branches can recover discriminative details, but it also increases the computation and storage needed to search traffic-camera image collections. With strong pretrained encoders, it is unclear when this additional complexity provides useful identity information. We address this question by separating the effects of joint training, feature aggregation, and the interface used to export descriptors. We compare independent and jointly trained representations under fixed-weight retrieval, examine the geometry and activity of their features, and measure encoder and gallery-search costs. These comparisons lead to a deployment-oriented evaluation protocol that judges each representation against an explicit retrieval reference and an application-defined resource budget. The final dual-encoder model improves mean average precision over its strongest component by 2.16 and 1.79 percentage points on VeRi-776 and VeRi-Wild, respectively. Other combinations lose accuracy, while changing the normalization interface can reverse the outcome without retraining. Compression further reduces gallery costs, although similar early-rank accuracy can conceal substantial deterioration in the returned candidate list. The results identify where additional representations are useful and how to assess their cost before deployment.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12379</id>
+    <title>Fully Automated Text-Image Synthesis for Robust Text-Based Person Retrieval</title>
+    <link href="https://arxiv.org/abs/2612.12379" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.12379" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Delong Liu</name>
+    </author>
+    <author>
+      <name>Haiwen Li</name>
+    </author>
+    <author>
+      <name>Zhaohui Hou</name>
+    </author>
+    <author>
+      <name>Weishu Chen</name>
+    </author>
+    <author>
+      <name>Fei Su</name>
+    </author>
+    <author>
+      <name>Zhicheng Zhao</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">Text-based Person Retrieval (TPR) faces critical challenges in practical applications, including zero-shot adaptation, few-shot adaptation, and robustness issues. To address these challenges, we propose a Text-Image Pairs Synthesis (TIPS) framework, which is capable of generating high-fidelity and diverse pedestrian text-image pairs in various real-world scenarios. Firstly, two task-specific adaptations of a diffusion model are used to develop a Seed Person Image Generator (SPG) and an Identity Preservation Generator (IDPG), thus generating person image sets that preserve the same identity. Secondly, a general TIPS approach utilizing LLM-driven text prompt synthesis is constructed to produce person images in conjunction with SPG and IDPG. Meanwhile, a Multi-modal Large Language Model (MLLM) is employed to filter images to ensure data quality and generate diverse captions. Furthermore, a Test-Time Augmentation (TTA) strategy is introduced, which combines textual and visual features via dual-encoder inference to consistently improve performance without architectural modifications. Extensive experiments conducted on TPR datasets demonstrate consistent performance improvements of three representative TPR methods across zero-shot, few-shot, and generalization settings.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12321</id>
+    <title>Synthetic-to-Real Ear Tag Detection and Reading for Swine Re-Identification and Long-Term Tracking</title>
+    <link href="https://arxiv.org/abs/2612.12321" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.12321" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Dong Duong</name>
+    </author>
+    <author>
+      <name>Anil Bhujel</name>
+    </author>
+    <author>
+      <name>Daniel Morris</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">Individual animal re-identification (Re-ID) in group-housed pens is needed for tracking through occlusions but is difficult because of high visual similarity between animals. Ear tags provide unique, fixed identity for each animal and are widely used in swine herds, but are only intermittently visible to a fixed camera. We present SwineTagNet, which combines a tag localizer trained on synthetic images with a pretrained reader, requiring no manually labeled ear-tag training images from the target deployment. To identify animals from these sparse reads, we introduce RosterID, an offline method that combines them with anonymous tracks from any tracker. It divides tracks at plausible identity switches and jointly assigns identities to the resulting tracklets using a known roster. When a tracklet's identity remains unresolved, RosterID reports a set of candidate animal IDs. We evaluate RosterID with three off-the-shelf bounding-box trackers and a keypoint tracker on two one-hour clips. With keypoint tracks, HOTA increases from 53.4 to 96.4 on the one-hour development clip and from 49.5 to 85.8 on an independent one-hour held-out clip. When allowed to leave identities unresolved, the system narrows identity to a single candidate for 86.0% and 59.3% of annotated animal observations, respectively, with identification precision of 99.6% and 99.7%.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.12318</id>
+    <title>Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification</title>
+    <link href="https://arxiv.org/abs/2612.12318" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.12318" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Siddharth Sachdeva</name>
+    </author>
+    <author>
+      <name>Sidharth Tadeparti</name>
+    </author>
+    <author>
+      <name>Hugo Ingelsson</name>
+    </author>
+    <author>
+      <name>Isabel Lopez</name>
+    </author>
+    <author>
+      <name>Aaditya Nalawade</name>
+    </author>
+    <author>
+      <name>Aadesh Salecha</name>
+    </author>
+    <author>
+      <name>Chandrashekhar Biradar</name>
+    </author>
+    <author>
+      <name>David B Lobell</name>
+    </author>
+    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
+    <summary type="text">Accurate tree species maps are needed for measuring and advancing carbon, biodiversity, and food-security outcomes in agroforestry, but labeled species data do not exist at scale. Data are particularly sparse in tropical countries, such as India, which have the greatest potential for agroforestry expansion. We develop a framework to scale groundtruth data to build tree species maps using a cross-view geo-localization pipeline called NUTMGS. This pipeline identifies trees in high-resolution satellite imagery and links detected georeferenced tree bounding boxes to street-view images using GPS metadata and ray tracing, linking each individual tree across five co-registered sensor modalities. Applying NUTMGS yields Agroforestree, a training and evaluation dataset spanning three tasks --- individual tree detection from satellite, species identification from street-view imagery, and species identification from remote sensing --- which together provide a framework for scaling data to map individual tree species using globally available data. To our knowledge, Agroforestree is the first expert-labeled individual-tree dataset to align each tree across five co-registered sensor modalities. It contains 353,644 expert-labeled tree crowns across 20 Indian states and 23,156 expert species-labeled trees in Rajasthan and Karnataka. We report species identification for each modality and find that tree species classification using street-view imagery achieves high accuracy across species, and that multi-spectral medium-resolution remote sensing pixel timeseries yield more accurate species classification than high-resolution satellite imagery. We evaluated various foundation models on our three tasks including BIOCLIP, DINOv3, and AlphaEarth and find that only BIOCLIP-2 substantially improves accuracy over supervised baselines.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.08575</id>
+    <title>Evaluating and Controlling Query-Encoder Updates for a Fixed Image Index</title>
+    <link href="https://arxiv.org/abs/2612.08575" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.08575" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-05T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Zijun Long</name>
+    </author>
+    <author>
+      <name>Quan Zhou</name>
+    </author>
+    <author>
+      <name>Congwen Liang</name>
+    </author>
+    <author>
+      <name>Yaoyu Jiang</name>
+    </author>
+    <author>
+      <name>Mohammad Shahidehpour</name>
+    </author>
+    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
+    <summary type="text">Re-encoding large image galleries is costly, so multimodal retrieval systems often update only the query encoder over a frozen image index. Yet one query update alters rankings across every shared collection, risking illusory source gains and silent target regressions. We pair cross-collection auditing with source-only sizing---without target selection data or extra online passes---across four dual encoders and four collections up to 542,246 images. First, uncalibrated baselines confound weight learning with centering: subtracting a source query mean from an unmodified encoder explains 42% to 144% of apparent source Recall@5 gains over native encoders, while matched calibration reverses negative uncalibrated changes on two contrastive models. Second, cheap target proxies mislead deployment checks: under matched calibration, default updates lose 2.06 to 2.41 full-catalog Recall@5 points on VisualNews across three models, whereas 5,000-image uniform sampling and coarse quantization distort changes in catalog-dependent directions and flip disjoint queries. Positive-preserving pooling from the calibrated original guarantees a one-sided upward bound on paired recall changes and recovers exact full-catalog Recall@1 to Recall@10 for moderate updates at under 0.4% catalog cost. Third, cross-collection losses stem largely from update overshoot. Selected solely on source development data, halving the default CLIP ViT-L/14 adapter reverses its VisualNews regression into a +0.73-point Recall@5 gain over the calibrated original, +3.13 above the default update; text-tower interpolation adds +6.36 source points, and fixed-weight distillation caps source negative flips below 0.6%.</summary>
+  </entry>
   <entry>
     <id>https://arxiv.org/abs/2612.11604</id>
     <title>AnyContrast: Representing Anything with General-Purpose Contrastive Supervision</title>
@@ -310,7 +617,7 @@
       <name>Raghav Kachroo</name>
     </author>
     <category term="video-retrieval" label="Video &amp; Text-Video Retrieval" />
-    <summary type="text">Image and video retrieval benchmarks give each test item several text queries, such as five captions per image or about forty per video, but results are reported as if every query were independent. We measure what this hides. When items have many queries, error bars are about 3x too small: on MSVD's human captions as on a benchmark built from paraphrases. On MSVD, 4 of 10 comparisons between fine-tuned models look significant only under the usual calculation, and two training runs of the same recipe look significantly different about half the time. With five captions per image (COCO, Flickr30k) the effect is smaller (1.2-1.3x), but the test sets are small: on Flickr30k, two fine-tuned models need a gap of about 1.8 R@1 points to be detected reliably (80% power), so a single-run gain of one or two points needs an interval before it is claimed. Training seeds add about as much noise again. We suggest three simple fixes and release a tool that applies them.</summary>
+    <summary type="text">Image and video retrieval benchmarks give each test item several text queries, such as five captions per image or about forty per video, but results are reported as if every query were independent. We measure what this hides. When items have many queries, error bars are about 3x too small, both on MSVD's human captions and on a benchmark built from paraphrases. On MSVD, 4 of 10 comparisons between fine-tuned models look significant only under the usual calculation, and two training runs of the same recipe look significantly different about half the time. With five captions per image (COCO, Flickr30k) the effect is smaller (1.2-1.3x), but the test sets are small: on Flickr30k, two fine-tuned models need a gap of about 1.8 R@1 points to be detected reliably (80% power), so a single-run gain of one or two points needs an interval before it is claimed. Training seeds add about as much noise again. We suggest three simple fixes and release a tool that applies them.</summary>
   </entry>
   <entry>
     <id>https://arxiv.org/abs/2612.09928</id>
@@ -3573,223 +3880,5 @@
     </author>
     <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
     <summary type="text">Multi-model database systems are evolving to natively support relational, document, graph, and increasingly vector data. This trend is driven by applications like Retrieval-Augmented Generation (RAG), which require cross-model analytical pipelines. However, existing multi-model benchmarks lack vector integration, rely on synthetic data struggling to preserve cross-model semantic consistency, and organize workloads by application domains rather than execution characteristics. To bridge this gap, we present MAP-Bench, a benchmark for cross-model analytical pipelines over these data models. Derived from OpenAlex, an open scholarly dataset, MAP-Bench offers a semantically consistent dataset where entities are coherently represented across models and linked via global identifiers. Its workload suite organizes queries into four execution patterns, including hybrid-lookup, attribute-aggregation, vector-similarity, and graph-traversal to reflect realistic analytical workflows. Beyond latency, MAP-Bench also evaluates resource usage and query complexity. Results show that pattern-oriented workloads reveal distinct performance bottlenecks related to join strategies, parallelism, vector search placement, and graph traversal mechanisms. No single system dominates across all patterns, while polyglot orchestration requires an estimated 2-4 times the query-writing effort of unified multi-model query languages.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.00042</id>
-    <title>Knowing When You Do Not Know: Sequential Map-Anchored Visual Localization for GNSS-Denied UAV Flight</title>
-    <link href="https://arxiv.org/abs/2612.00042" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.00042" rel="related" type="application/pdf" title="PDF" />
-    <link href="https://github.com/YusufGUNEL/GeoAnchor" rel="related" title="Code" />
-    <published>2026-11-27T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Yusuf Günel</name>
-    </author>
-    <category term="image-retrieval" label="Image Retrieval &amp; Visual Search" />
-    <summary type="text">Matching a downward-looking camera against a pre-loaded satellite map is the standard route to absolute position when GNSS is denied. The recent literature optimises this as a single-image retrieval problem, and the common benchmark is close to saturated. A flying aircraft, however, produces a sequence, and in that setting the larger problem is that many frames cannot be matched at all. We fuse cross-view matching with visual odometry in a particle filter and evaluate on ten real UAV survey flights spanning 406-2572 m altitude, 9-103 km per flight and acquisition dates from 2016 to 2023. On the seven flights whose imagery is usable against the basemap the system holds a median error of 8.4-24.8 m with at least 99.7% of frames localised, while visual odometry alone drifts 2803 m over 74 km. The same machinery gives two further results. The residual rotation of each map match exposes the platform's heading error, so the system can calibrate its own magnetometer deviation without GNSS, cutting odometry drift from 3.795% to 0.865% of distance travelled. The match rate, which can be measured on a planned route before flight, predicts whether the system will work there at all ($ρ=-0.764$ against log error, with a threshold near 50%). We also report a negative result. Replacing LoFTR with RoMa raises the match rate on the failing flights from 12-42% to 96-100%, yet makes end-to-end accuracy much worse, because RoMa returns confident correspondences for unrelated imagery. In localization, a matcher earns its place by returning nothing when the imagery does not match.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.38312</id>
-    <title>StablePrivacy: Zero-Shot Full-Body Video Anonymization Using Diffusion Models For Downstream Data Utility</title>
-    <link href="https://arxiv.org/abs/2611.38312" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.38312" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-27T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Rohit Bharadwaj</name>
-    </author>
-    <author>
-      <name>Duolikun Danier</name>
-    </author>
-    <author>
-      <name>Zhenzhang Ye</name>
-    </author>
-    <author>
-      <name>Jugesh Sundram</name>
-    </author>
-    <author>
-      <name>Laura Sevilla-Lara</name>
-    </author>
-    <author>
-      <name>Hakan Bilen</name>
-    </author>
-    <category term="re-identification" label="Person &amp; Object Re-Identification" />
-    <summary type="text">Existing privacy research mainly targets facial anonymization in images, overlooking identifying cues beyond the face (e.g., clothing and hair) or the challenges of video data. We propose StablePrivacy, a diffusion-based framework for full-body video anonymization that improves the privacy--utility trade-off. Built on Stable Diffusion, our method operates in a zero-shot manner without dataset-specific training. The framework preserves pose and scene context via ControlNet conditioning and latent-space inpainting, while a memory bank enforces temporal consistency across frames. We further introduce an injection module that retains task-relevant structure while removing identity cues. Experiments on video instance segmentation, action recognition, and person re-identification show that StablePrivacy attains a stronger privacy--utility trade-off than existing full-body anonymization methods, with competitive downstream performance across tasks and the clearest gains on person re-identification. Project page: https://rohit901.github.io/stable-privacy/</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.38297</id>
-    <title>Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL</title>
-    <link href="https://arxiv.org/abs/2611.38297" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.38297" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-27T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Sharath Chandra Kampili</name>
-    </author>
-    <author>
-      <name>Abhilash Rao Mesala</name>
-    </author>
-    <author>
-      <name>Ramakrishna Kommineni</name>
-    </author>
-    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
-    <summary type="text">Enterprise retrieval-augmented generation (RAG) increasingly runs vector search inside geo-distributed SQL databases, where the corpus is fresh, transactional, and subject to data-residency rules. Where the vectors live relative to their users then decides retrieval latency, freshness, and compliance. We compare five placement strategies on a three-region deployment of a commercially available geo-distributed SQL database with emulated wide-area latency and its native vector index: a centralized table, follower reads, a global table, and home-region partitioning searched globally or locally. The workload is 20,963 SQuAD passages with real questions. Approximate nearest neighbor search amplifies network distance: a remote top-10 query costs 4.2 round trips beyond its local cost, so medians span 6.4 ms to over 700 ms (112x) across strategies that differ only in placement. Local strategies pay elsewhere, in staleness, write latency, or missed answers. We propose LARR, a locality-aware retrieval router that searches the home partition first and escalates to a cross-region fan-out only when the best local distance exceeds a calibrated threshold. With 90% of questions issued from the answer's home region, LARR matches the fan-out's hit@10 (70.7% vs. 70.5%; 95% CI of the difference [-1.4, +1.9] points) at 5.9x lower mean latency. The result holds live on held-out questions, with production-style three-node-per-region replication, and on three real cloud regions (6.1x). With a second, transformer-based embedding model, LARR matches the fan-out at 3.5x lower latency, and its throughput advantage persists under concurrent load. A replicated centroid sketch (LARR-S) sharpens escalation when locality is weaker. We also report a pitfall with partitioned vector indexes.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.38051</id>
-    <title>LarkupVideo: Towards Efficient and Grounded Agentic Long-Form Video Question Answering</title>
-    <link href="https://arxiv.org/abs/2611.38051" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.38051" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-25T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Abdelrahman Abounida</name>
-    </author>
-    <author>
-      <name>Sergey Yurchenko</name>
-    </author>
-    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
-    <summary type="text">Long-form video question answering remains challenging because relevant information can be scattered across hours of footage, making exhaustive video processing expensive and important details easy to miss. We introduce LarkupVideo, an agentic multimodal retrieval-augmented system that extends existing vision-language models with persistent video memory and query-aware reasoning. Rather than repeatedly processing an entire video, LarkupVideo builds a reusable, timestamped index of speech and visual observations, retrieves evidence relevant to each question, and selectively re-inspects source segments when additional evidence is needed. We evaluate LarkupVideo in a curated pilot study of 19 predominantly long videos selected from Video-MME, LongVideoBench, and additional recordings. Four vision-language models, Qwen 3.8 Max, Gemini 3.8 Flash, Muse Spark 1.3, and MiniMax M3, are evaluated both as LarkupVideo vision readers and as native full-video baselines, with TwelveLabs Pegasus 1.5 as an external baseline. Answers are evaluated using reference matching and an LLM judge, with difficulty-weighted scores aggregated into a video-level pass rate. LarkupVideo achieves a higher video-level pass rate with all four readers. Gemini improves from 31.6% to 78.9% while reducing total computational cost by 89.3%, and Muse improves from 78.9% to 84.2% with a 35.8% cost reduction, whereas Qwen and MiniMax incur higher total costs. These preliminary results suggest that persistent indexing and agentic retrieval can make long-form video understanding more accurate and, for some models, more computationally efficient.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.24206</id>
-    <title>GALA: Gallery-Level Alignment for Real-Life Vision Decoding from EEG</title>
-    <link href="https://arxiv.org/abs/2611.24206" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.24206" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-18T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Philippe Forest</name>
-    </author>
-    <author>
-      <name>Giulia Lioi</name>
-    </author>
-    <author>
-      <name>Mai Pham Quyen</name>
-    </author>
-    <author>
-      <name>Alix Lamouroux</name>
-    </author>
-    <author>
-      <name>Javen Shi</name>
-    </author>
-    <author>
-      <name>Adrien Merlini</name>
-    </author>
-    <category term="image-retrieval" label="Image Retrieval &amp; Visual Search" />
-    <summary type="text">Neural decoding of visual experience from electroencephalography (EEG) has achieved strong performance in intra-subject settings, but current methods fail to generalize across individuals: in cross-subject EEG-to-image retrieval on the standard 200-way benchmark THINGS-EEG2, top-1 accuracy drops from above 80% within subjects to about 32% for an unseen subject. Adapting a pre-trained encoder to new subjects and sessions typically requires labeled data, a bottleneck that limits practical deployment. In a practical brain-computer interface (BCI), however, the possible outcomes are known in advance and form a gallery of candidates, and the unlabeled EEG of the user accumulates as soon as the device is used. We propose a new setting, incremental transductive calibration, a form of online test-time adaptation in which the decoder is calibrated regularly on all the unlabeled EEG received so far and on the known gallery, without any labels. It is closer to a deployed BCI than the zero-shot and batch evaluations in current use. In our protocol, queries arrive one at a time, with unknown and possibly unequal frequencies, and each query is decoded before it is used for calibration. We introduce GALA (GAllery-Level Alignment), a label-free calibration method that registers the unlabeled EEG embeddings onto the gallery through shrinkage whitening, hubness correction and an optimal-transport (Sinkhorn-Procrustes) alignment with query frequencies estimated from the buffer, updated after every query. On THINGS-EEG2, with a gallery of 200 images, it raises the top-1 accuracy on a new subject from 28% to 67% over 53 minutes of use. Across 60 evaluation settings that vary the gallery size, the query frequencies and the number of repetitions averaged per query, GALA is the most accurate label-free method in every setting, 6.6 points above the best competing method on average at the end of the stream.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2603.07874</id>
-    <title>Toward Unified Multimodal Representation Learning: Contrastive Alignment of Text, Image, and Point Cloud</title>
-    <link href="https://arxiv.org/abs/2603.07874" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2603.07874" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-03-09T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Ximeng Tao</name>
-    </author>
-    <author>
-      <name>Dimitar Filev</name>
-    </author>
-    <author>
-      <name>Gaurav Pandey</name>
-    </author>
-    <category term="instance-landmark-retrieval" label="Instance-Level &amp; Landmark Retrieval" />
-    <summary type="text">Contrastive Language-Image Pre-training (CLIP) has shown impressive performance in aligning visual and textual representations. Recent works have extended this paradigm to 3D vision, where a common strategy is to align point-cloud representations with text and image features through pairwise contrastive objectives. However, such pairwise formulations optimize modality pairs separately rather than multimodal tuples jointly. In this paper, we propose Contrastive Tensor Pre-training (CTP), a joint contrastive learning framework that extends the pairwise similarity matrix to a multimodal similarity tensor for text--image--point-cloud alignment. We further study two key aspects of joint multimodal learning. First, we show that a simple geometric scorer can effectively align the three modality representations. Second, we identify partial-match negatives introduced by joint tuple construction and show that masking them improves joint alignment. Experiments on real-world automotive LiDAR from nuScenes and dense point clouds from ULIP-ShapeNet show that CTP outperforms a matched pairwise baseline in both zero-shot classification and instance-level retrieval. The learned representations also transfer to KITTI and Waymo without target-domain training, further supporting the cross-dataset generalization of CTP.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.37888</id>
-    <title>Localization Is Sufficient for GPS-Denied Aerial Navigation</title>
-    <link href="https://arxiv.org/abs/2611.37888" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.37888" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-27T00:00:00Z</published>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <author>
-      <name>Rukai Gao</name>
-    </author>
-    <author>
-      <name>Michael Lanier</name>
-    </author>
-    <author>
-      <name>Eric Xing</name>
-    </author>
-    <author>
-      <name>Nathan Jacobs</name>
-    </author>
-    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
-    <summary type="text">Zero-shot visual place recognition against georeferenced aerial imagery supports accurate GPS-denied UAV position estimation without task-specific training, but existing results rely on prescribed flight paths, inertial odometry, and maps that describe the current scene. We study what happen when the loop is closed: a UAV released at an unknown position must reach a known goal using only sequential observations and a pre-acquired reference map, with no route, no inertial odometry in the localization chain, and no training. We formalize this setting as a continuous POMDP and prove a finite-sample bound showing that the belief concentrates at a rate given by the difference between two divergences, terrain distinctiveness and reference-map staleness, and that the controller enters this rate only by choosing where the margin is sampled. A matching lower bound follows: where the margin is near-uniform over the reachable region, an information-seeking detour can improve concentration by at most a map-determined factor, and where staleness dominates it cannot help at all. Between these lies a regime of sharply varying margin in which a detour can pay, and which our benchmarks do not isolate. Empirically, we find that localization is the binding constraint: a particle filter weighted by off-the-shelf foundation-model descriptors and guided by direct goal-pointing reaches success rates of 0.91 and 0.60 across mild and severe mapchange benchmarks (temporally extended SwissView and post-disaster xBD), outperforming the strongest reinforcement learning baseline (0.76 and 0.36) and a SLAM+A pipeline (0.51 and 0.08). The advantage widens as the map ages: SLAM+A falls from 0.51 to 0.08 under structural change, the belief-space approach from 0.91 to 0.60. As the analysis predicts, four active-localization mechanisms give no improvement on these two benchmarks and often cost efficiency.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.37688</id>
-    <title>ViFCLIP: Video-text Representation Learning with Fine-grained Video-text Alignment</title>
-    <link href="https://arxiv.org/abs/2611.37688" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.37688" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-27T00:00:00Z</published>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <author>
-      <name>Hamza Farach</name>
-    </author>
-    <author>
-      <name>Renaud Vandeghen</name>
-    </author>
-    <author>
-      <name>Fida Mohammad Thoker</name>
-    </author>
-    <author>
-      <name>Bernard Ghanem</name>
-    </author>
-    <author>
-      <name>Anthony Cioppa</name>
-    </author>
-    <category term="video-retrieval" label="Video &amp; Text-Video Retrieval" />
-    <summary type="text">Video-text representation learning has shown promising capabilities in many multi-modal applications. Current methods follow the de-facto vision-text alignment during pre-training, allowing a shared representation. However, video-text alignment methods train on coarse-grained text description, resulting in weak representations for detailed, fine-grained descriptions. While some approaches tried to incorporate long captions for learning fine-grained representations, they only rely on a global video-text alignment, failing to effectively capture such fine-grained details. To address this issue, we propose ViFCLIP, a video-text model trained with fine-grained video-text alignment. Our model integrates learnable frame-tokens, allowing a fine-grained visual representation beyond the global video representation. We also adopt a subcaption sampling strategy that generates diverse and multi-granular fine-grained textual supervision extracted from detailed captions. Finally, our fine-grained alignment method relies on a token-to-token interaction where each subcaption is aligned with its most similar frame-token. Our model shows SOTA results on many zero-shot text-to-video retrieval datasets against prior video-text dual encoders and MLLM models. Project page: https://uliege-viulab.github.io/vifclip.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.37582</id>
-    <title>Generative Video Anonymization: Whole-Body Identity Suppression with Scene and Action Preservation</title>
-    <link href="https://arxiv.org/abs/2611.37582" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.37582" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-27T00:00:00Z</published>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <author>
-      <name>Zeyu Chen</name>
-    </author>
-    <author>
-      <name>Enkeleda Thaqi</name>
-    </author>
-    <author>
-      <name>Zhuojiang Cai</name>
-    </author>
-    <author>
-      <name>Enkelejda Kasneci</name>
-    </author>
-    <category term="re-identification" label="Person &amp; Object Re-Identification" />
-    <summary type="text">Re-identification systems recognize people by body shape, clothing, hair and gait, so anonymizing only the face leaves most of a person's identity in a video. We study Generative Video Anonymization (GVA): replacing every person in a video with a different person who performs the same action in the same scene. We formalize GVA as identity suppression under action, scene and temporal constraints, and argue that general video editing methods are ill-suited to it because they do not ground the subject, do not push the identity away, and do not anchor the new identity over time. We propose an evaluation protocol that attacks anonymized videos with temporally disjoint retrieval and with appearance, clothes-changing, face, gait and soft-biometric attackers, and that measures utility on time-aligned frames. We introduce Belvedere Museum, an egocentric benchmark recorded during regular museum visits, where visitors must be distinguished from painted and sculpted people. Finally, we present MOSAIC, a training-free pipeline that grounds people with LMM-verified segmentation, plans a counterfactual identity per clip, and regenerates the people with a mask-conditioned video diffusion transformer. On OpenHumanVid, where the original video is re-identified at 95% cross-time Rank-1, MOSAIC reduces appearance, clothes-changing, face and gait attackers to 24.5, 19.5, 4.9 and 42.6, the lowest of any temporally coherent generative method, while preserving the scene at 0.951 SPS.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.37018</id>
-    <title>A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning</title>
-    <link href="https://arxiv.org/abs/2611.37018" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.37018" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-27T00:00:00Z</published>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <author>
-      <name>Mahdi Beitollahi</name>
-    </author>
-    <author>
-      <name>Mehdi Setayesh</name>
-    </author>
-    <author>
-      <name>Mohammad Hossein Moslemi</name>
-    </author>
-    <author>
-      <name>Hongliang Li</name>
-    </author>
-    <author>
-      <name>Zhitang Chen</name>
-    </author>
-    <category term="cross-modal-retrieval" label="Image-Text &amp; Cross-Modal Retrieval" />
-    <summary type="text">Contrastive representation learning typically contrasts corresponding samples across two views, as in InfoNCE. However, the mutual information bound of sample-wise InfoNCE is limited by the number of negative samples and does not explicitly discourage redundancy across features. To address these issues, we study sample-wise and feature-wise contrastive learning through a common mutual information formulation to understand how to combine them. Our analysis of the feature axis reveals an additional penalty arising from the dependence and non-exchangeability of feature channels and motivates feature standardization before contrastive matching. The two objectives are complementary: the sample-wise objective distinguishes inputs, while the feature-wise objective promotes informative, non-redundant features. We prove that the mutual information captured along either axis lower-bounds the mutual information between the full embedding matrices, providing a principled basis for combining the two objectives. Our extensive experiments across image representation learning and cross-modal retrieval demonstrate that the combined objective improves over either objective alone and outperforms existing self-supervised learning methods in frozen-representation evaluations.</summary>
   </entry>
 </feed>
