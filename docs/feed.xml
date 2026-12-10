@@ -5,11 +5,365 @@
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/" rel="alternate" type="text/html" />
   <id>https://ezharjan.github.io/DailyImageRetrievalArxiv/</id>
-  <updated>2026-12-09T21:39:16Z</updated>
+  <updated>2026-12-10T23:29:06Z</updated>
   <author>
     <name>Image Retrieval arXiv Daily</name>
   </author>
   <generator uri="https://github.com/Ezharjan/DailyImageRetrievalArxiv" version="2.0.0">daily_arxiv.py</generator>
+  <entry>
+    <id>https://arxiv.org/abs/2612.15437</id>
+    <title>Sketch First, Details Later: Reliability-Guided Self-Supervised Cross-View Geo-Localization</title>
+    <link href="https://arxiv.org/abs/2612.15437" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.15437" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author>
+      <name>Hongrui Yin</name>
+    </author>
+    <author>
+      <name>Hongyang Zhang</name>
+    </author>
+    <author>
+      <name>Ziyi Wang</name>
+    </author>
+    <author>
+      <name>Man On Pun</name>
+    </author>
+    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
+    <summary type="text">Self-supervised cross-view geo-localization aims to learn cross-view representations without using paired training data. Existing synthesis-assisted methods leverage a synthetic view to initialize cross-view correspondence and further train on real images with self-supervised or semi-supervised approaches. However, the inconsistent reliability within synthetic views is overlooked. While the spatial layout of roads and buildings is relatively stable, local appearance is often distorted by synthesizer-induced artifacts. The direct use of synthetic views introduces noisy supervision, which biases the initial representation and reduces the quality of subsequent pair mining. To address this, we propose RSGeo, a reliability-guided self-supervised framework with two training stages. Firstly, Structure-Centric Training captures reliable coarse spatial structures in synthetic views, and discriminative and view-consistent regions in panoramas, providing structure-centric cross-view representations. Furthermore, Progressive Discriminant Learning gradually expands the panorama-satellite pair training set while alleviating noisy supervision from incorrect pairs, allowing the model to learn fine-grained discriminative features from real satellite images. Experiments on CVUSA and CVACT show that RSGeo outperforms existing self-supervised methods and demonstrates stronger generalization ability.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.15206</id>
+    <title>H2RBoxGeo: Weakly Supervised Rotated Box Learning for Cross-View Object Geo-Localization</title>
+    <link href="https://arxiv.org/abs/2612.15206" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.15206" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author>
+      <name>Bo Lv</name>
+    </author>
+    <author>
+      <name>Le Wu</name>
+    </author>
+    <author>
+      <name>Xinwang Xiao</name>
+    </author>
+    <author>
+      <name>Guoqi Wang</name>
+    </author>
+    <author>
+      <name>Yingying Zhu</name>
+    </author>
+    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
+    <summary type="text">Cross-View Object Geo-Localization (CVOGL) aims to localize a query-specified target by establishing object-level correspondence between the query target and its corresponding instance in a geo-referenced reference image. Existing methods usually represent object locations with horizontal bounding boxes (HBBs). However, many objects in remote sensing images exhibit diverse geometric layouts, for which HBBs provide limited geometric representations and often fail to accurately capture object locations and spatial extents, thereby restricting localization precision. Furthermore, due to the high annotation cost of oriented bounding boxes (OBBs) and segmentation masks, existing CVOGL datasets and methods remain predominantly focused on HBB-based localization. To address this gap, we formulate HBB-to-OBB CVOGL, a weakly supervised localization task that aims to learn OBB representations across views using only HBB annotations. To facilitate research on this problem and support standardized evaluation, we construct the CVROGL dataset and establish a corresponding benchmark. We further propose H2RBoxGeo, a weakly supervised framework for learning OBB localization from HBB-only supervision. Extensive experiments on CVROGL show that, despite using only HBB annotations, H2RBoxGeo learns effective OBB representations and achieves state-of-the-art performance across most OBB localization metrics, demonstrating that accurate localization can be achieved under low-cost HBB supervision.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.15088</id>
+    <title>Are Cross-View Object Geo-Localization Models Really Grounding the Target?</title>
+    <link href="https://arxiv.org/abs/2612.15088" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.15088" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author>
+      <name>Bo Lv</name>
+    </author>
+    <author>
+      <name>Qingwang Zhang</name>
+    </author>
+    <author>
+      <name>Le Wu</name>
+    </author>
+    <author>
+      <name>Guoqi Wang</name>
+    </author>
+    <author>
+      <name>Xiaohan Zhang</name>
+    </author>
+    <author>
+      <name>Yingying Zhu</name>
+    </author>
+    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
+    <summary type="text">Cross-view object geo-localization (CVOGL) aims to locate a target in a satellite reference image, as specified by a point prompt in a ground- or drone-view query image. Despite advances in localization accuracy, whether correct predictions genuinely rely on task-required target-defining information remains insufficiently investigated. We find that models can still correctly localize the original target on a substantial subset of originally correct samples even when the query image, point prompt, or both are replaced with constant-valued or mismatched inputs. We refer to this discrepancy between localization correctness and task-consistent input dependencies as task-level reasoning shortcuts. We formally characterize these shortcuts from the task definition, establish an input intervention framework with the standardized one diagnostic protocol, and introduce the Shortcut Retention Rate (SR) to categorize and quantify shortcut behaviors. Evaluations on four benchmarks (CVOGL, CMA-Loc, VIGOR-Building, and CMLocation) confirm their existence and reveal varying severity across models and datasets. We further investigate potential contributing factors from both data and model perspectives. To mitigate these shortcuts, we propose Factual-Counterfactual Differential Learning (FCDL), which strengthens models' reliance on target-defining information by contrasting localization responses at the ground-truth target location between matched and mismatched query-prompt pairs. Experiments show that FCDL substantially reduces shortcut retention while generally maintaining or improving complete-input localization accuracy. Nevertheless, residual shortcuts indicate that this issue remains unresolved. Our findings highlight the need to evaluate not only localization correctness but also whether predictions rely on the target-defining information required by the task.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.14953</id>
+    <title>LoViS: Low-Resolution Adversarial Views with Full-Resolution Semantics for Robust CLIP</title>
+    <link href="https://arxiv.org/abs/2612.14953" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.14953" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author>
+      <name>Wenxuan Wang</name>
+    </author>
+    <author>
+      <name>Chenglei Wang</name>
+    </author>
+    <author>
+      <name>Hanjie Wang</name>
+    </author>
+    <author>
+      <name>Chenhao Pang</name>
+    </author>
+    <author>
+      <name>Xuelin Qian</name>
+    </author>
+    <category term="cross-modal-retrieval" label="Image-Text &amp; Cross-Modal Retrieval" />
+    <summary type="text">Vision-language models such as CLIP recognize unseen categories zero-shot, yet small adversarial perturbations of the input image can break the image-text match and alter their predictions. Adversarial fine-tuning improves CLIP's robustness by training its image encoder on perturbed images, but often compromises clean accuracy and zero-shot generalization. We find that resolution plays two distinct roles in adversarial fine-tuning: low-resolution views benefit robustness learning, whereas full-resolution images provide more reliable semantic targets. However, most existing methods use a single resolution for both the training inputs and the semantic targets. We therefore propose LoViS, which separates the resolutions used for adversarial view construction and semantic supervision. LoViS randomly down-samples training images with probability 0.5, generates adversarial examples on the resulting views, and aligns the student's class- and word-level predictions with those of a frozen CLIP teacher on the original full-resolution images. Experiments on 14 datasets show that LoViS achieves state-of-the-art clean accuracy and robust accuracy under PGD, CW, and AutoAttack.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.14662</id>
+    <title>EpisodicBench: Do Multimodal Embedding Models Really Understand Videos?</title>
+    <link href="https://arxiv.org/abs/2612.14662" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.14662" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author>
+      <name>Yu Huang</name>
+    </author>
+    <author>
+      <name>Yibo Yan</name>
+    </author>
+    <author>
+      <name>Jiejian Zhang</name>
+    </author>
+    <author>
+      <name>Jiahao Huo</name>
+    </author>
+    <author>
+      <name>Yi Cao</name>
+    </author>
+    <author>
+      <name>Mingdong Ou</name>
+    </author>
+    <author>
+      <name>Jungang Li</name>
+    </author>
+    <author>
+      <name>Hanqian Li</name>
+    </author>
+    <author>
+      <name>Yonghua Hei</name>
+    </author>
+    <author>
+      <name>Haowen Xiang</name>
+    </author>
+    <author>
+      <name>Xuming Hu</name>
+    </author>
+    <category term="video-retrieval" label="Video &amp; Text-Video Retrieval" />
+    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
+    <summary type="text">Existing video retrieval benchmarks primarily evaluate whether models can match textual descriptions with visual content. However, in real-world, people rarely search for videos by recalling literal descriptions. Instead, they retrieve videos by remembering meaningful and abstractive episodes. Since multimodal embedding models has become the dominant component in modern retrieval system, the discrepancy raises a fundamental question: \textit{Do they truly understand videos like human beings?} To answer this question, we introduce \textbf{EpisodicBench}, the \textit{first} benchmark to systematically evaluate the capability of MLLM-based embedding models to represent complex video semantics under the \textbf{Partially Relevant Video Retrieval} (PRVR) setting. EpisodicBench contains diverse untrimmed videos spanning multiple domains and pairs them with episodic queries derived from temporally grounded dense captions. Unlike conventional description level queries, episodic queries evaluate whether the embedded representation can capture implicit intentions, causal relations, and high level semantics beyond explicit visual observations. Experimental results demonstrate that current state-of-the-art multimodal embedding models still struggle to retrieve videos from such episodic queries, since \textbf{none of them achieves an R@1 above 50\%}. Further analyses examine the impact of the audio modality and different query characteristics and video properties, revealing key challenges for video retrieval beyond description matching.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.14609</id>
+    <title>Not All Source Data Transfer Equally: In-Run Target-Conditioned Source Data Valuation and Reweighting for UDA Person Re-Identification</title>
+    <link href="https://arxiv.org/abs/2612.14609" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.14609" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author>
+      <name>Yujia Zhang</name>
+    </author>
+    <author>
+      <name>Yongfei Zhang</name>
+    </author>
+    <author>
+      <name>Changxiao Ma</name>
+    </author>
+    <author>
+      <name>Yuzhuo Ma</name>
+    </author>
+    <author>
+      <name>Haoxuan Xu</name>
+    </author>
+    <author>
+      <name>Hangyuan Yang</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">Unsupervised domain adaptive person re-identification (UDA ReID) is commonly framed as target pseudo-label refinement. Yet target clusters are initialized and repeatedly reshaped by labeled source supervision. We argue that source utility is neither intrinsic nor static: a source unit can be discriminative in its home domain while inducing misleading cross-camera neighborhoods or unstable associations in the target domain, and its effect may change as adaptation progresses. Existing methods nevertheless treat source data as a fixed and uniformly beneficial resource, overlooking both target-conditioned and temporal mismatches. We propose Dual-Utility Source Valuation (DUSV), an in-run framework that advances source data optimization along three dimensions: from source-only to joint source-target utility, from identity-level to camera-aware identity-camera units, and from static scoring to checkpoint-local estimation. DUSV formulates Source Discriminative Energy (SDE) and Target Structural Energy (TSE) to characterize source reliability and evolving target structure, respectively. In-Run Structural Response Estimation (ISRE) estimates these effects along one valuation trajectory. Promote-Retain-Suppress (PRS) converts recent responses into source replay weights. A fresh adaptation run applies these weights and routes them to target pseudo-clusters. Across UDA ReID hosts, gains over the corresponding host reach 4.0 mAP and 5.7 Rank-1 points. On Market-1501$\rightarrow$MSMT17 with TransReID, DUSV gains 0.66 mAP and 0.99 Rank-1 points over KAIROS.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.14524</id>
+    <title>GeoRefiner: Ephemeris- and Attitude-Free Georeferencing of Satellite Imagery via Deep Feature Matching and Rational Function Models</title>
+    <link href="https://arxiv.org/abs/2612.14524" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.14524" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author>
+      <name>Luca Marini</name>
+    </author>
+    <author>
+      <name>Joris Timmermans</name>
+    </author>
+    <author>
+      <name>Gabriele Meoni</name>
+    </author>
+    <author>
+      <name>Jian Guo</name>
+    </author>
+    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
+    <summary type="text">Small satellites often lack accurate geolocation, limiting their use in precision Earth observation applications such as disaster monitoring. For PhiSat-2, the observed onboard georeferencing errors reach 5.6-35.9 km. We present GeoRefiner, a largely automated pipeline that corrects these errors without satellite ephemeris, attitude records, a sensor model or manually collected ground control points. GeoRefiner matches each tile against a temporally close Sentinel-2 L1C reference with deep feature matchers, assigns each correspondence a digital elevation model (DEM) height and fits a 3D rational function model (RFM) with height-free denominators from scratch. Because the correspondences contain many outliers, hypotheses are generated with a six-point first-order RFM and the full model is estimated by local optimization (RFM1-LO). Per-pixel georeferencing maps are obtained by inverting the RFM, and monotonicity-constrained refinement (MCR) replaces local coordinate reversals. On seven PhiSat-2 tiles spanning coastal, urban, arid, forested and mountainous terrain, evaluated at 13-15 independent check points per tile, GeoRefiner reduces the RMSE with respect to Sentinel-2 to 4.9-18.4 m (mean 10.6 m). Among nine sparse and dense matchers, only RoMa stays below 19 m at every site. Compared with RANSAC on the full RFM, RFM1-LO lowers the error in most matcher-site pairs and halves RoMa's worst-site error. DEM heights reduce the error 20-fold on Alpine terrain viewed about 12° off nadir, whereas an optional water filter and MCR bring no significant gain.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.14382</id>
+    <title>GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding</title>
+    <link href="https://arxiv.org/abs/2612.14382" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.14382" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author>
+      <name>Jie Wang</name>
+    </author>
+    <author>
+      <name>Honghua Huang</name>
+    </author>
+    <author>
+      <name>Xi Ge</name>
+    </author>
+    <author>
+      <name>Jianhui Su</name>
+    </author>
+    <author>
+      <name>Wen Liu</name>
+    </author>
+    <author>
+      <name>Shiguo Lian</name>
+    </author>
+    <category term="cross-modal-retrieval" label="Image-Text &amp; Cross-Modal Retrieval" />
+    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
+    <category term="visual-document-retrieval-rag" label="Visual Document Retrieval &amp; Multimodal RAG" />
+    <summary type="text">Retrieval-Augmented Generation (RAG) has emerged as a powerful paradigm for enhancing the factual accuracy and interpretability of Large Language Models (LLMs). However, existing RAG frameworks predominantly focus on unimodal (text-only) retrieval, failing to fully exploit the implicit and relational features of multimodal data. To address this limitation, we propose GM-RAG, a novel Cross-Modal Retrieval-Augmented Generation Framework with Knowledge Graph Enhancement and Unified Multimodal Embedding. Within this framework, a novel Unified Multimodal Embedding module is introduced, which leverages state-of-the-art open-source multimodal embedding models to seamlessly map diverse modalities - including text, images, and videos - into a shared, high-dimensional semantic space. This unified representation effectively bridges the cross-modal semantic gap, enabling direct and precise similarity calculations between heterogeneous data types. Furthermore, we incorporate a graph enhancement mechanism to enrich the retrieved contexts with structured relational information, thereby significantly improving the model's reasoning capabilities. Extensive experiments demonstrate that our framework achieves superior performance compared to existing methods. The studies confirm the effectiveness of both the unified embedding strategy and the graph-enhanced retrieval. This work provides a robust and efficient MultiModal-RAG solution for next-generation multimodal AI systems.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.14272</id>
+    <title>Beyond Shared Metrics: Learning Target-Aware Metrics for Protein-Ligand Affinity Ranking</title>
+    <link href="https://arxiv.org/abs/2612.14272" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.14272" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author>
+      <name>Kelin Wu</name>
+    </author>
+    <author>
+      <name>Xin Hong</name>
+    </author>
+    <author>
+      <name>Jingbo Hu</name>
+    </author>
+    <author>
+      <name>Yanyan Lan</name>
+    </author>
+    <category term="fine-grained-metric-learning" label="Fine-Grained Retrieval &amp; Metric Learning" />
+    <summary type="text">Protein--ligand affinity ranking is a fundamental task in drug discovery, where candidate molecules are prioritized according to their relative binding affinity for a given target. Recent protein--ligand retrieval models have substantially improved representation learning, yet they all rely on a shared scoring metric across protein targets. This assumption overlooks the heterogeneous criteria by which different targets distinguish ligand variations. We show theoretically that, as target-specific ranking preferences become increasingly heterogeneous, no single shared metric can simultaneously satisfy all protein targets. Motivated by this insight, we propose DrugLens, a target-aware scoring framework that preserves a shared Lorentz representation space while learning lightweight target-aware metrics through target-conditioned adaptation. Extensive experiments demonstrate that DrugLens establishes state-of-the-art performance on affinity-ranking benchmarks, improves activity-cliff prediction, and efficiently adapts to previously unseen protein targets using only five labeled ligands, highlighting the practical value of target-aware metrics for drug discovery.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.14262</id>
+    <title>Data-Efficient Attribute Classification for Wildlife Re-Identification with Vision Foundation Models</title>
+    <link href="https://arxiv.org/abs/2612.14262" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.14262" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author>
+      <name>Ankit Kumar Upadhyay</name>
+    </author>
+    <author>
+      <name>Fedor Zolotarev</name>
+    </author>
+    <author>
+      <name>Ekaterina Nepovinnykh</name>
+    </author>
+    <author>
+      <name>David Kimiti</name>
+    </author>
+    <author>
+      <name>Martha Fischer</name>
+    </author>
+    <author>
+      <name>Daniel Rubenstein</name>
+    </author>
+    <author>
+      <name>Charles V. Stewart</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">Photographic re-identification (re-ID) supports wildlife censuses by matching individuals across images, but upstream classifiers must first determine which detections are usable. Viewpoint (VP) classification groups detections by the visible side so that only same-side annotations are compared. Census-annotation (CA) classification retains annotations whose identifying region is visible, sharp, and unoccluded enough for reliable matching. Conventional pipelines train a separate convolutional network for each task and species, requiring labelled data and GPU retraining. We instead use SAM 3 and a frozen DINOv3 vision transformer to embed each animal and fit only a lightweight CPU classifier. We compare full crops with background-masked crops. Across eight species, seven public datasets, and 13 task settings, our approach reaches within 0.03 of full-data macro F1 using 66-1,560 annotations; six of nine terrestrial settings require at most 286. At a shared performance target, when both approaches use the same masked or unmasked crops, it requires fewer annotations than fine-tuned CNNs in 10 of 13 settings, ties in two, and requires more in one. Its full-data F1 is higher in eight of nine terrestrial settings and remains within 0.03 of the CNN in all four aquatic settings. Under matched source-target preprocessing, masked pipelines score numerically higher in all three zero-shot tests, but the difference ranges from 0.007 F1 for same-species dataset transfer to 0.257 when both dataset and species change; cross-event and cross-county CA transfer scores 0.864 versus 0.835 macro F1. Frozen foundation features are thus a data-efficient alternative to end-to-end CNN fine-tuning, while the choice between masked and unmasked inputs should be made using validation data.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.14150</id>
+    <title>RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data</title>
+    <link href="https://arxiv.org/abs/2612.14150" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.14150" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author>
+      <name>Shahira K. C.</name>
+    </author>
+    <author>
+      <name>Abhimanyu Prajapati</name>
+    </author>
+    <author>
+      <name>Sai Jagarlamudi</name>
+    </author>
+    <author>
+      <name>Sagar Bisht</name>
+    </author>
+    <author>
+      <name>Koleti Yashwanth Chowdary</name>
+    </author>
+    <author>
+      <name>C. Krishna Mohan</name>
+    </author>
+    <category term="visual-document-retrieval-rag" label="Visual Document Retrieval &amp; Multimodal RAG" />
+    <summary type="text">Vision Language Models (VLMs) have extensive clinical applications, resulting in an increasing demand for medical VLMs. Despite their promising results, VLMs are susceptible to hallucinations that are clinically dangerous and poorly captured by text generation metrics. Retrieval augmented generation (RAG) helps in reducing hallucinations by incorporating relevant external knowledge during the autoregressive generation process. In this work, we use Visual RAG (VRAG) on the CheXpert Plus corpus with LLaVA 1.5-7B as the backbone, and measure hallucination directly through a controlled probing protocol. This framework takes an X-ray image as input to perform visual question answering (VQA) and medical report generation alongside mitigating hallucinations in the VLMs. LLaVA is first finetuned on frontal chest X-ray images paired with their raw reports, and then trained for VRAG. VQA test pairs are automatically constructed from the radiology reports, and three models are evaluated: a base model, a domain adapted model, and a VRAG finetuned model. All are evaluated under three retrieval conditions: no retrieval, VRAG retrieval, and a random-retrieval control. On CheXpert Plus, V-RAG finetuning with retrieval raises finding level precision from 0.549 to 0.844 and MCC from +0.159 to +0.472, corresponding to a reduction in the hallucination rate from 45.1% to 15.6%; the ordering no-retrieval &lt; random &lt; VRAG holds for both trained models on CheXpert Plus, MIMIC-CXR and IU X-Ray datasets. We found that retrieval relevance with visual grounding drives hallucination reduction. The generated reports are further grounded visually using MAIRA-2, which localizes the image region of each finding so that human evaluators can verify the reports in an interactive application we developed. We further use Reinforcement Learning with Verifiable Reward (RLVR) to reason about when retrieval is worth invoking.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.14102</id>
+    <title>Ultralytics Tracker: Online Multi-Object Tracking with Detector-Native Appearance and Motion Uncertainty</title>
+    <link href="https://arxiv.org/abs/2612.14102" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.14102" rel="related" type="application/pdf" title="PDF" />
+    <link href="https://github.com/ultralytics/ultralytics" rel="related" title="Code" />
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author>
+      <name>Glenn Jocher</name>
+    </author>
+    <author>
+      <name>Jing Qiu</name>
+    </author>
+    <author>
+      <name>Fatih Cagatay Akyon</name>
+    </author>
+    <author>
+      <name>Muhammet Esat Kalfaoglu</name>
+    </author>
+    <author>
+      <name>Mengyu Liu</name>
+    </author>
+    <author>
+      <name>Bowei Hou</name>
+    </author>
+    <author>
+      <name>Onuralp Sezer</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">Ultralytics develops YOLO, its inference runtime, and Ultralytics Tracker as one system. The tracker samples four points per box from detector features, so re-identification needs no separate encoder or training. It estimates diagonal appearance covariance online, grows it during gaps, and compares returns with track and scene distributions. Finer per-point descriptors rank known candidates. A damped motion filter propagates box uncertainty. We compare seven presets on five datasets with YOLO26n and YOLO26x and all five sizes on MOT17. Ultralytics Tracker leads IDF1 and HOTA in all six development groups with YOLO26x and in four with YOLO26n. Its YOLO26x MOT17 lead depends on extra low-confidence candidates. On MOT20, it has the lowest median latency at every size. Code is at https://github.com/ultralytics/ultralytics</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.14076</id>
+    <title>Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries</title>
+    <link href="https://arxiv.org/abs/2612.14076" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.14076" rel="related" type="application/pdf" title="PDF" />
+    <link href="https://github.com/mrsladoje/sweet-search" rel="related" title="Code" />
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author>
+      <name>Marko Sladojevic</name>
+    </author>
+    <author>
+      <name>Marko Arsenović</name>
+    </author>
+    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
+    <summary type="text">Approximate nearest-neighbour indexes are usually compared at a recall target, although applications see the retrieval quality of the final ranking; on code search, recall misjudged that quality in both directions (exploratory). We therefore hold each system to its fastest configuration that keeps 99% of exact-search MRR@10 or nDCG@10 on development queries by a bootstrap lower bound, frozen before any held-out query runs; this selects configurations and guarantees nothing for new queries. Our system, sweet-ANN from the open-source sweet-search engine, finds candidates with binary codes (an exact scan up to 150k vectors, an HNSW walk above) and rescores them. It is compared with six libraries (FAISS, USearch, hnswlib, ScaNN, DiskANN and Intel SVS) on five x86 and ARM CPUs, one query at a time on one core. In a pre-registered replication on two fresh sets of 0.5M and 1M vectors, with one embedding model and three cloud CPUs, it was faster than the dev-fastest library in all six latency tests under the declared page-fault rule (1.45-2.83x), also with the index preloaded (post hoc). Faster and non-inferior together held in three of six tests, all on MS MARCO; on CQADupStack neither our system nor the selected libraries kept 99% by the held-out bound. The harness, frozen configurations and records are released.</summary>
+  </entry>
   <entry>
     <id>https://arxiv.org/abs/2612.13404</id>
     <title>PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding</title>
@@ -396,22 +750,73 @@
       <name>Jiapeng Chen</name>
     </author>
     <author>
+      <name>Xiaohui Chen</name>
+    </author>
+    <author>
       <name>Yulong Chen</name>
+    </author>
+    <author>
+      <name>Yuzhe Chen</name>
+    </author>
+    <author>
+      <name>Anran Ding</name>
     </author>
     <author>
       <name>Haonan Fan</name>
     </author>
     <author>
+      <name>Yiyang Fan</name>
+    </author>
+    <author>
+      <name>Hongyi Fu</name>
+    </author>
+    <author>
+      <name>Xujie Han</name>
+    </author>
+    <author>
+      <name>Yufei Han</name>
+    </author>
+    <author>
+      <name>Wentao Hong</name>
+    </author>
+    <author>
       <name>Kaiyu Jiang</name>
+    </author>
+    <author>
+      <name>Shixin Jiang</name>
+    </author>
+    <author>
+      <name>Bingyi Li</name>
+    </author>
+    <author>
+      <name>Chunyang Li</name>
+    </author>
+    <author>
+      <name>Xiaowei Li</name>
     </author>
     <author>
       <name>Yingxin Li</name>
     </author>
     <author>
+      <name>Zihan Lin</name>
+    </author>
+    <author>
       <name>Changyi Liu</name>
     </author>
     <author>
+      <name>Mingqiao Liu</name>
+    </author>
+    <author>
+      <name>Xikai Liu</name>
+    </author>
+    <author>
       <name>Xinwei Long</name>
+    </author>
+    <author>
+      <name>Yancheng Long</name>
+    </author>
+    <author>
+      <name>Zeyi Lu</name>
     </author>
     <author>
       <name>Na Nie</name>
@@ -420,13 +825,43 @@
       <name>Yijie Nie</name>
     </author>
     <author>
+      <name>Qile Su</name>
+    </author>
+    <author>
       <name>Jianxiong Wang</name>
+    </author>
+    <author>
+      <name>Xu Wang</name>
+    </author>
+    <author>
+      <name>Yunkun Wang</name>
+    </author>
+    <author>
+      <name>Zeyu Wang</name>
     </author>
     <author>
       <name>Qingliu Wu</name>
     </author>
     <author>
       <name>Yu Xia</name>
+    </author>
+    <author>
+      <name>Hanwei Xiao</name>
+    </author>
+    <author>
+      <name>Haoyang Xu</name>
+    </author>
+    <author>
+      <name>Wenbin Xu</name>
+    </author>
+    <author>
+      <name>Zhonghao Yan</name>
+    </author>
+    <author>
+      <name>Haoyu Zhang</name>
+    </author>
+    <author>
+      <name>Luoyuan Zhang</name>
     </author>
     <author>
       <name>Qi Zhang</name>
@@ -522,7 +957,7 @@
       <name>Oleksandr Lukashov</name>
     </author>
     <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
-    <summary type="text">Multimodal embedding models are usually built from separate towers, with a language model, a vision encoder and an audio encoder that together run hundreds of millions of parameters per input. We present OmniDeBERTa, a family of compact encoders in which text, images and speech pass through one DeBERTa trunk with a feed-forward expert per modality. The encoder is trained from scratch, and the only pre-trained network used in training is a multi-tower teacher, EmbeddingGemma-2, which supervises two depths of the student. A middle layer predicts discrete codes of the teacher's patch and frame features, and the top layer matches the teacher's embeddings and their neighbourhoods. Masked language modelling and cross-modal reconstruction in the same trunk let the encoder also make token-level decisions and write captions and transcripts without a decoder. With 115M active parameters, OmniDeBERTa-300M-A115M-Embedder scores 66.3 on MTEB(eng, v2), 1.2 points below the teacher's public results, reaches 91.5% of the teacher on the English non-OCR tasks of MIEB with 2.7x fewer active parameters per image, and comes within 1.2 points of it on the English speech tasks of MAEB. The 4-layer OmniDeBERTa-100M-A30M-Embedder, with 30M active parameters, keeps 96.7% of the teacher's MTEB score. OmniDeBERTa-300M-A115M-Base transcribes LibriSpeech with 3.6% and 7.3% WER on test-clean and test-other, close to Whisper small.en, and reaches 79.0 CIDEr zero-shot on NoCaps with selection among six candidates. All Embedders share the teacher's vector space and, on GPU with our fused kernels, encode images and speech 4-18x faster than the teacher.</summary>
+    <summary type="text">Multimodal embedding models are usually built from separate towers, with a language model, a vision encoder and an audio encoder that together run hundreds of millions of parameters per input. We present OmniDeBERTa, a family of compact encoders in which text, images and speech pass through one DeBERTa trunk with a feed-forward expert per modality. The encoder is trained from scratch, and the only pre-trained network used in training is a multi-tower teacher, EmbeddingGemma-2, which supervises two depths of the student. A middle layer predicts discrete codes of the teacher's patch and frame features, and the top layer matches the teacher's embeddings and their neighbourhoods. Masked language modelling and cross-modal reconstruction in the same trunk let the encoder also make token-level decisions and write captions and transcripts without a decoder. With 115M active parameters, OmniDeBERTa-300M-A115M-Embedder scores 66.3 on MTEB(eng, v2), 1.2 points below the teacher's public results, reaches 91.5% of the teacher on the English non-OCR tasks of MIEB with 2.7x fewer active parameters per image, and comes within 1.2 points of it on the English speech tasks of MAEB. The 4-layer OmniDeBERTa-100M-A30M-Embedder, with 30M active parameters, keeps 96.7% of the teacher's MTEB score. OmniDeBERTa-300M-A115M-Base transcribes LibriSpeech with 3.6% and 7.3% WER on test-clean and test-other, close to the English Whisper small, and reaches 79.0 CIDEr zero-shot on NoCaps with selection among six candidates. All Embedders share the teacher's vector space and, on GPU with our fused kernels, encode images and speech 4-18x faster than the teacher.</summary>
   </entry>
   <entry>
     <id>https://arxiv.org/abs/2612.11144</id>
@@ -582,6 +1017,7 @@
     <title>Efficient yet Effective: Visual Document Retrieval via Plug-and-Play Reconstructive Late Interaction</title>
     <link href="https://arxiv.org/abs/2612.10866" rel="alternate" type="text/html" />
     <link href="https://arxiv.org/pdf/2612.10866" rel="related" type="application/pdf" title="PDF" />
+    <link href="https://github.com/FFFFFFUN/ReLI" rel="related" title="Code" />
     <published>2026-12-07T00:00:00Z</published>
     <updated>2026-12-08T00:00:00Z</updated>
     <author>
@@ -2413,1472 +2849,5 @@
     </author>
     <category term="cross-modal-retrieval" label="Image-Text &amp; Cross-Modal Retrieval" />
     <summary type="text">In this work, we investigate whether multimodal alignment can emerge from predictive learning without explicit contrastive optimization. We introduce U-JEPA, a joint-embedding predictive architecture for end-to-end multimodal pretraining that learns aligned representations without contrastive objectives or negative samples. U-JEPA employs an exponential-moving-average (EMA) teacher-student framework with pair-specific prediction targets, encouraging alignment to emerge directly within modality-specific encoders. Crucially, the learned representations remain aligned and directly comparable after the training-specific components are discarded. We evaluate U-JEPA on image-text pretraining using CC3M and CC12M datasets. Compared with CLIP baselines, U-JEPA improves zero-shot image-text retrieval by up to 16% relative, substantially reduces the modality gap, and achieves strong performance across zero-shot classification, vision benchmarks, and compositional understanding, while also supporting token-level late interaction for additional gains. These findings demonstrate that strong cross-modal alignment can emerge from predictive learning without explicit contrastive optimization, suggesting JEPA as a strong alternative to contrastive objectives for multimodal alignment and transferable representations.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.40810</id>
-    <title>Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation</title>
-    <link href="https://arxiv.org/abs/2611.40810" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.40810" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Junxiang Zeng</name>
-    </author>
-    <author>
-      <name>Haopeng Jin</name>
-    </author>
-    <author>
-      <name>Bingkang Shi</name>
-    </author>
-    <author>
-      <name>Tao Yu</name>
-    </author>
-    <author>
-      <name>Yifei Ma</name>
-    </author>
-    <author>
-      <name>Tianyu Zong</name>
-    </author>
-    <author>
-      <name>Zhenyu Guan</name>
-    </author>
-    <author>
-      <name>Hao Liu</name>
-    </author>
-    <author>
-      <name>Hongzhu Yi</name>
-    </author>
-    <category term="cross-modal-retrieval" label="Image-Text &amp; Cross-Modal Retrieval" />
-    <category term="video-retrieval" label="Video &amp; Text-Video Retrieval" />
-    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
-    <summary type="text">Continuous multimodal embeddings and discrete semantic identifiers (SIDs) address complementary objectives: the former aligns heterogeneous observations in a metric space, whereas the latter allocates a finite catalog code budget for generative indexing and decoding. Standard residual vector quantization minimizes global reconstruction distortion, which can invert near-boundary query-candidate comparisons and force spurious fine-grained agreement when discriminative modalities are absent. We introduce Omni-SID, a retrieval-preserving semantic tokenizer learned over a frozen omni-modal embedding provider. Omni-SID jointly optimizes reconstruction commitment, query-margin preservation over near-boundary candidate triples, and partial-view coarse-prefix agreement gated by detached shared-evidence confidence. By coupling near-boundary comparisons with paired observation subsets during training, the tokenizer separates evidence-supported cross-view invariance from semantic shifts caused by missing audio, video, image, or text streams. We derive a deterministic pairwise margin certificate characterizing when continuous top-K rankings survive quantization, and export a versioned catalog manifest that serves dense retrieval, autoregressive decoding, parallel masked generation, discriminative ranking, and slate scoring from a single discrete code assignment. Across cross-modal audio-video retrieval and multimodal recommendation benchmarks, our evaluation framework isolates tokenizer retention and multi-consumer transfer from upstream representation gains under matched code budgets.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.40712</id>
-    <title>Adapting Graph Construction with Learned Matrices for Cross-Modal Vector Search</title>
-    <link href="https://arxiv.org/abs/2611.40712" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.40712" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Zekai Wu</name>
-    </author>
-    <author>
-      <name>Rong-Hua Li</name>
-    </author>
-    <author>
-      <name>Junjie Yao</name>
-    </author>
-    <author>
-      <name>Qiangqiang Dai</name>
-    </author>
-    <author>
-      <name>Guoren Wang</name>
-    </author>
-    <author>
-      <name>Xiaowei Zhu</name>
-    </author>
-    <author>
-      <name>Kai Zeng</name>
-    </author>
-    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
-    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
-    <category term="visual-document-retrieval-rag" label="Visual Document Retrieval &amp; Multimodal RAG" />
-    <summary type="text">Recent advances in multimodal retrieval-augmented generation (RAG) have increased the demand for efficient out-of-distribution (OOD) vector search, in which query and base vectors follow different distributions. Mainstream graph-based indexes perform well for in-distribution (ID) queries but often require substantially more distance computations for OOD queries to achieve the same recall. Despite using historical queries to improve graph construction, existing OOD indexes still lead to inefficient search paths. In this paper, we propose Matrix, a graph-based index that calibrates construction distances by matching the second moments of distance differences induced by base vectors and OOD queries. We derive a unique symmetric positive definite solution and prove that paired transformations preserve the original distances between queries and base vectors. To efficiently reach scattered nearest neighbors, we learn a binary tree from historical OOD queries and their nearest neighbors to quickly select suitable entry vertices. Extensive experiments on four real-world OOD datasets show that, at matched Recall@100, Matrix achieves up to 2.97x the throughput of the fastest state-of-the-art OOD index and up to 43% fewer distance computations than the baseline with the lowest count, while maintaining a modest index cost. With only 1/40 as many historical queries, Matrix outperforms all evaluated baselines on LAION.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.40673</id>
-    <title>Match the Positive to the Index: Why Whole-Tile Training Limits Dense Cross-View Geo-Localization</title>
-    <link href="https://arxiv.org/abs/2611.40673" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.40673" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Fabian Deuser</name>
-    </author>
-    <author>
-      <name>Tobias Hallmen</name>
-    </author>
-    <author>
-      <name>Jasmin Steinbrecher</name>
-    </author>
-    <author>
-      <name>Martin Werner</name>
-    </author>
-    <author>
-      <name>Norbert Oswald</name>
-    </author>
-    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
-    <summary type="text">Cross-view geo-localization retrieves georeferenced overhead tiles matching a ground-level query. Densely indexing overlapping, tile-sized crops provides more precisely aligned references but introduces visually similar candidates. In line with observations from previous work, we show that this can reduce R@1 by up to 12.8 percentage points for published models trained with whole-tile positives. We attribute this to a mismatch between the training positive and the dense index. Whole-tile training treats an overhead tile as a positive match regardless of the camera's position within it, providing no incentive to rank geographically closer references higher. Image content then decides among the crops near the camera, and the top-ranked crop often belongs to a neighboring tile, which counts as a miss. A training-free spatial vote over the crops more than recovers the lost R@1 and raises the same models up to 10.8 percentage points above their R@1 without the dense index. To address the mismatch itself, we introduce LaSo (Lattice positives with Soft siblings), which uses the nearest lattice crop as the positive and neighboring crops as distance-weighted soft targets. Using one embedding per crop and no re-ranking, LaSo outperforms spatially voted whole-tile models by 7.5-33.3 percentage points in R@1 across VIGOR and DReSS, achieving median localization errors as low as 1.3 m on VIGOR and 2.6 m on DReSS.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.40506</id>
-    <title>VeilLens: Explainable and Granular Analysis and Protection Against Visual Privacy Risks Beyond Visible Appearance</title>
-    <link href="https://arxiv.org/abs/2611.40506" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.40506" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Weihao Jin</name>
-    </author>
-    <author>
-      <name>Zuchen Li</name>
-    </author>
-    <author>
-      <name>Ke Sun</name>
-    </author>
-    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
-    <summary type="text">Recent vision-language models (VLMs) have substantially elevated the threat level of visual privacy. A single shared image can reveal sensitive information not only through explicit identifiers, but also through weak and compositional cues that enable semantic reasoning about identity, precise locations, and social relationships. Existing visual privacy tools primarily target predefined visible identifiers or apply generic image transformations, making them ill-suited for reasoning-capable VLM attackers and offering limited explainability, granularity, and user control. We present VeilLens, an explainable framework that identifies and grounds privacy-relevant cues, protects them through controllable generative editing, and verifies residual leakage in an iterative reasoning--grounding--editing--verification loop. We evaluate VeilLens on 1,454 images with more than 20,000 VLM API calls across compositional privacy, geolocation, and social-relationship inference. VeilLens reduces mean inferred privacy risk by 48.7% on 500 compositional-privacy images and block-level ($\leq 0.5$ km) geolocation success from 40.2% to 14.6% under Gemini-3.1-Pro-Preview. A 25-participant user study shows improved privacy awareness while preserving image utility, with 70.7% of responses preferring the protected images.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.40413</id>
-    <title>SieveVL: A Sub-Billion Dual-Granularity Evidence Reranker and Localizer for Multimodal Retrieval-Augmented Generation</title>
-    <link href="https://arxiv.org/abs/2611.40413" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.40413" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Haoyue Peng</name>
-    </author>
-    <author>
-      <name>Yuan Liu</name>
-    </author>
-    <author>
-      <name>Fanliang Hu</name>
-    </author>
-    <author>
-      <name>Lei Huang</name>
-    </author>
-    <author>
-      <name>Wenli Cai</name>
-    </author>
-    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
-    <category term="visual-document-retrieval-rag" label="Visual Document Retrieval &amp; Multimodal RAG" />
-    <summary type="text">Multimodal retrieval-augmented generation (MRAG) degrades when coarse retrievers pass visually similar distractors, redundant pages, and unpruned forms to strong readers. Existing 2B-8B rerankers perform coarse ordering only without calibration, while visual citation frameworks restrict scope to documents or couple grounding to heavy autoregressive decoding. We propose SieveVL-0.8B, a unified 0.873B evidence sieve (23.68M trainable parameters across unfrozen visual.merger, language-model LoRA, a Yes-No-initialized support head, and a bilinear pointer head) that executes candidate reranking, intra-page region localization, and hierarchical six-strip pruning in decoupled, non-autoregressive forward passes before a frozen 27B reader. Trained under a six-stratum listwise-citation objective with stripped image titles, one frozen SieveVL-0.8B (Main) checkpoint reaches 58.98% 27B accuracy on MRAG-Bench (+1.85 pp over CLIP, 95% CI [+0.07, +3.67]; ahead of a 2.44 times larger ACL 2026 canonical selector and an 8B reranker in point accuracy at 1.51-3.13 times lower latency, reversing CLIP's no-gold distraction drop by +3.02 pp) and outperforms the 2B baseline on 5/6 metrics across all 374 Visual-RAG Section 5.1 pools (62.57% Hit@5; 19.09% Recall@10), cuts 50.9%-84.5% of reader visual tokens across XFUND, MP-DocVQA, and zero-shot English FUNSD given OCR/layout boxes (96.43% Band Hit@1; 0.0% wrong-field recovery), and attains 0.8755 ANLS and 81.83% isolated answer-page accuracy on the 5,019-question ICDAR RRC MP-DocVQA hidden test server (2026-11-26 snapshot, numerically placing #5). Furthermore, its null-anchored listwise calibration variant (Null-Cal) enables zero-tuning $τ=0$ abstention on MRAG-Bench (57.58% accuracy, -12.5% visual tokens) and reaches 0.8714 Top-2 ANLS on MP-DocVQA val.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.40240</id>
-    <title>Clipstral: Image, Video, and Multilingual Text Embedder</title>
-    <link href="https://arxiv.org/abs/2611.40240" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.40240" rel="related" type="application/pdf" title="PDF" />
-    <link href="https://github.com/mistral/mistral-multimodal-embed" rel="related" title="Code" />
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Umberto Tomasini</name>
-    </author>
-    <author>
-      <name>Federico Baldassarre</name>
-    </author>
-    <author>
-      <name>Rupert Menneer</name>
-    </author>
-    <author>
-      <name>Matthieu Futeral</name>
-    </author>
-    <author>
-      <name>Josselin Somerville Roberts</name>
-    </author>
-    <author>
-      <name>Matthieu André</name>
-    </author>
-    <author>
-      <name>Hugo Thimonier</name>
-    </author>
-    <author>
-      <name>Sean Cha</name>
-    </author>
-    <author>
-      <name>Kilian Tep</name>
-    </author>
-    <author>
-      <name>Emmanuel Gottlob</name>
-    </author>
-    <author>
-      <name>Tomas Hodan</name>
-    </author>
-    <author>
-      <name>Sagar Vaze</name>
-    </author>
-    <author>
-      <name>Aaron Buhendwa</name>
-    </author>
-    <author>
-      <name>Abdelaziz Bounhar</name>
-    </author>
-    <author>
-      <name>Abhijeet Somani</name>
-    </author>
-    <author>
-      <name>Aditi Kabra</name>
-    </author>
-    <author>
-      <name>Adrian Valente</name>
-    </author>
-    <author>
-      <name>Adrien Petralia</name>
-    </author>
-    <author>
-      <name>Adrien Sadé</name>
-    </author>
-    <author>
-      <name>Agnes Valenti</name>
-    </author>
-    <author>
-      <name>Alan Jeffares</name>
-    </author>
-    <author>
-      <name>Albert Jiang</name>
-    </author>
-    <author>
-      <name>Alberto Bietti</name>
-    </author>
-    <author>
-      <name>Aleksandr Dremov</name>
-    </author>
-    <author>
-      <name>Aleksandr Timashov</name>
-    </author>
-    <author>
-      <name>Alexandre Cahill</name>
-    </author>
-    <author>
-      <name>Alexandre Gavaudan</name>
-    </author>
-    <author>
-      <name>Alexandre Laval</name>
-    </author>
-    <author>
-      <name>Alexandre Sablayrolles</name>
-    </author>
-    <author>
-      <name>Alexandros Sanchez Vassopoulos</name>
-    </author>
-    <author>
-      <name>Amélie Héliou</name>
-    </author>
-    <author>
-      <name>Amos You</name>
-    </author>
-    <author>
-      <name>André Jonasson</name>
-    </author>
-    <author>
-      <name>Andrea Tirinzoni</name>
-    </author>
-    <author>
-      <name>Andreas Fürst</name>
-    </author>
-    <author>
-      <name>Andrew Bai</name>
-    </author>
-    <author>
-      <name>Andrew Zhao</name>
-    </author>
-    <author>
-      <name>Andy Ehrenberg</name>
-    </author>
-    <author>
-      <name>Andy Lo</name>
-    </author>
-    <author>
-      <name>Angele Lenglemetz</name>
-    </author>
-    <author>
-      <name>Anmol Agarwal</name>
-    </author>
-    <author>
-      <name>Ansgar Pfeifer</name>
-    </author>
-    <author>
-      <name>Antonia Calvi</name>
-    </author>
-    <author>
-      <name>Antonio Tirone</name>
-    </author>
-    <author>
-      <name>Arata Suzuki</name>
-    </author>
-    <author>
-      <name>Arjun Majumdar</name>
-    </author>
-    <author>
-      <name>Arnaud Tournier</name>
-    </author>
-    <author>
-      <name>Arnav Arora</name>
-    </author>
-    <author>
-      <name>Artem Korkhov</name>
-    </author>
-    <author>
-      <name>Arthur Fournier</name>
-    </author>
-    <author>
-      <name>Arthur Wilcke</name>
-    </author>
-    <author>
-      <name>Artjom Joosen</name>
-    </author>
-    <author>
-      <name>Ash Kumar</name>
-    </author>
-    <author>
-      <name>Augustin Lombard</name>
-    </author>
-    <author>
-      <name>Avi Sooriyarachchi</name>
-    </author>
-    <author>
-      <name>Aylin Guliz Akkus</name>
-    </author>
-    <author>
-      <name>Aysenur Karaduman Utkur</name>
-    </author>
-    <author>
-      <name>Bachir Djermani</name>
-    </author>
-    <author>
-      <name>Baptiste Bout</name>
-    </author>
-    <author>
-      <name>Baptiste Rozière</name>
-    </author>
-    <author>
-      <name>Barna Pásztor</name>
-    </author>
-    <author>
-      <name>Baudouin De Monicault</name>
-    </author>
-    <author>
-      <name>Benjamin Holzschuh</name>
-    </author>
-    <author>
-      <name>Benjamin Tibi</name>
-    </author>
-    <author>
-      <name>Benno Stein</name>
-    </author>
-    <author>
-      <name>Bernhard Stadlbauer</name>
-    </author>
-    <author>
-      <name>Bhargavi Bhaskar</name>
-    </author>
-    <author>
-      <name>Binbing Hou</name>
-    </author>
-    <author>
-      <name>Błażej Osiński</name>
-    </author>
-    <author>
-      <name>Boris van Breugel</name>
-    </author>
-    <author>
-      <name>Brennan Sprinkle</name>
-    </author>
-    <author>
-      <name>Camille Le Scao</name>
-    </author>
-    <author>
-      <name>Chaoran Yu</name>
-    </author>
-    <author>
-      <name>Charlotte Cronjäger</name>
-    </author>
-    <author>
-      <name>Chen-Yo Sun</name>
-    </author>
-    <author>
-      <name>Chris Bamford</name>
-    </author>
-    <author>
-      <name>Christian Wallenwein</name>
-    </author>
-    <author>
-      <name>Christophe Renaudin</name>
-    </author>
-    <author>
-      <name>Claudio Teixeira Medeiros</name>
-    </author>
-    <author>
-      <name>Clémence Lanfranchi</name>
-    </author>
-    <author>
-      <name>Colin Bonatti</name>
-    </author>
-    <author>
-      <name>Corentin Barreau</name>
-    </author>
-    <author>
-      <name>Corentin Sautier</name>
-    </author>
-    <author>
-      <name>Cyprien Courtot</name>
-    </author>
-    <author>
-      <name>Daniel Lopes</name>
-    </author>
-    <author>
-      <name>Daniel Marczak</name>
-    </author>
-    <author>
-      <name>Darius Dabert</name>
-    </author>
-    <author>
-      <name>David Byrne</name>
-    </author>
-    <author>
-      <name>Diego Couto de las Casas</name>
-    </author>
-    <author>
-      <name>Dominik Nuss</name>
-    </author>
-    <author>
-      <name>Dylan Rubini</name>
-    </author>
-    <author>
-      <name>Dzmitry Soupel</name>
-    </author>
-    <author>
-      <name>Edouard Vilain</name>
-    </author>
-    <author>
-      <name>Elizaveta Demyanenko</name>
-    </author>
-    <author>
-      <name>Elliot Chane-Sane</name>
-    </author>
-    <author>
-      <name>Emilien Fugier</name>
-    </author>
-    <author>
-      <name>Emma Bou Hanna</name>
-    </author>
-    <author>
-      <name>Erik Aas</name>
-    </author>
-    <author>
-      <name>Etienne Duchesne</name>
-    </author>
-    <author>
-      <name>Etienne Goffinet</name>
-    </author>
-    <author>
-      <name>Fabian Paischer</name>
-    </author>
-    <author>
-      <name>Fabian Schlager</name>
-    </author>
-    <author>
-      <name>Faruk Ahmed</name>
-    </author>
-    <author>
-      <name>Félix Rosseeuw</name>
-    </author>
-    <author>
-      <name>Filip Szatkowski</name>
-    </author>
-    <author>
-      <name>Filippo Vicentini</name>
-    </author>
-    <author>
-      <name>Florian Sestak</name>
-    </author>
-    <author>
-      <name>Florian Wiesner</name>
-    </author>
-    <author>
-      <name>Gabrielle Berrada</name>
-    </author>
-    <author>
-      <name>Gaëtan Ecrepont</name>
-    </author>
-    <author>
-      <name>Gaspard Blanchet</name>
-    </author>
-    <author>
-      <name>Gaspard Donada Vidal</name>
-    </author>
-    <author>
-      <name>Gaurav Mahajan</name>
-    </author>
-    <author>
-      <name>Gauthier Guinet</name>
-    </author>
-    <author>
-      <name>Genevieve Hayes</name>
-    </author>
-    <author>
-      <name>George Christoglou</name>
-    </author>
-    <author>
-      <name>Georgii Novikov</name>
-    </author>
-    <author>
-      <name>Giada Pistilli</name>
-    </author>
-    <author>
-      <name>Gonzague de Carpentier</name>
-    </author>
-    <author>
-      <name>Graeme Nail</name>
-    </author>
-    <author>
-      <name>Guillaume Breton</name>
-    </author>
-    <author>
-      <name>Guillaume Kunsch</name>
-    </author>
-    <author>
-      <name>Guillaume Lample</name>
-    </author>
-    <author>
-      <name>Guillaume Martin</name>
-    </author>
-    <author>
-      <name>Guillaume Neau</name>
-    </author>
-    <author>
-      <name>Guillaume Raille</name>
-    </author>
-    <author>
-      <name>Guillaume Richard</name>
-    </author>
-    <author>
-      <name>Guillem Simeon Miquel</name>
-    </author>
-    <author>
-      <name>Gunjan Dhanuka</name>
-    </author>
-    <author>
-      <name>Gunshi Gupta</name>
-    </author>
-    <author>
-      <name>Hamza Senhaji Rhazi</name>
-    </author>
-    <author>
-      <name>Han Zhou</name>
-    </author>
-    <author>
-      <name>Hédi Hadiji</name>
-    </author>
-    <author>
-      <name>Himanshu Jaju</name>
-    </author>
-    <author>
-      <name>Hope McGovern</name>
-    </author>
-    <author>
-      <name>Hubert de Parseval</name>
-    </author>
-    <author>
-      <name>Hugo Cisneros</name>
-    </author>
-    <author>
-      <name>Hugo Germain</name>
-    </author>
-    <author>
-      <name>Hugo Venturini</name>
-    </author>
-    <author>
-      <name>Hyeonju Lee</name>
-    </author>
-    <author>
-      <name>Hyunwoo Oh</name>
-    </author>
-    <author>
-      <name>Iliass Lasri</name>
-    </author>
-    <author>
-      <name>Ilyas Oulkadda</name>
-    </author>
-    <author>
-      <name>Jacques Sun</name>
-    </author>
-    <author>
-      <name>Jade Hardouin</name>
-    </author>
-    <author>
-      <name>Jakub Krajewski</name>
-    </author>
-    <author>
-      <name>Jan Ludziejewski</name>
-    </author>
-    <author>
-      <name>Jason Rute</name>
-    </author>
-    <author>
-      <name>Jean de Becdelièvre</name>
-    </author>
-    <author>
-      <name>Jean Quentin</name>
-    </author>
-    <author>
-      <name>Jean-Malo Delignon</name>
-    </author>
-    <author>
-      <name>Jessica Chudnovsky</name>
-    </author>
-    <author>
-      <name>Jianchao Li</name>
-    </author>
-    <author>
-      <name>Jie Zhang</name>
-    </author>
-    <author>
-      <name>Joachim Studnia</name>
-    </author>
-    <author>
-      <name>Joep Barmentlo</name>
-    </author>
-    <author>
-      <name>Johannes Brandstetter</name>
-    </author>
-    <author>
-      <name>John Harvill</name>
-    </author>
-    <author>
-      <name>Jonas Amar</name>
-    </author>
-    <author>
-      <name>Jonas Schweizer</name>
-    </author>
-    <author>
-      <name>Jonathan Crabbe</name>
-    </author>
-    <author>
-      <name>Jonathan Roberts</name>
-    </author>
-    <author>
-      <name>Joran Lereec</name>
-    </author>
-    <author>
-      <name>Joséphine Delas</name>
-    </author>
-    <author>
-      <name>Jules Depersin</name>
-    </author>
-    <author>
-      <name>Julien Denize</name>
-    </author>
-    <author>
-      <name>Julien Tauran</name>
-    </author>
-    <author>
-      <name>Julien Verlaguet</name>
-    </author>
-    <author>
-      <name>Karmesh Yadav</name>
-    </author>
-    <author>
-      <name>Kartik Khandelwal</name>
-    </author>
-    <author>
-      <name>Kathleen Butler</name>
-    </author>
-    <author>
-      <name>Kelvin Ou</name>
-    </author>
-    <author>
-      <name>Khemi Chew Jia Jin</name>
-    </author>
-    <author>
-      <name>Khyathi Chandu</name>
-    </author>
-    <author>
-      <name>Konstantin Mishchenko</name>
-    </author>
-    <author>
-      <name>Kris Jankowski</name>
-    </author>
-    <author>
-      <name>Kriz Chan</name>
-    </author>
-    <author>
-      <name>Kush Jain</name>
-    </author>
-    <author>
-      <name>Larissa Laich</name>
-    </author>
-    <author>
-      <name>Laura Calem</name>
-    </author>
-    <author>
-      <name>Laurence Aitchison</name>
-    </author>
-    <author>
-      <name>Laurent Callot</name>
-    </author>
-    <author>
-      <name>Laurent Direr</name>
-    </author>
-    <author>
-      <name>Laurent Fainsin</name>
-    </author>
-    <author>
-      <name>Léo Cotteleer</name>
-    </author>
-    <author>
-      <name>Léonard Blier</name>
-    </author>
-    <author>
-      <name>Loic Chadoutaud</name>
-    </author>
-    <author>
-      <name>Loïck Chambon</name>
-    </author>
-    <author>
-      <name>Lorenzo Proietti</name>
-    </author>
-    <author>
-      <name>Louis Faucon</name>
-    </author>
-    <author>
-      <name>Louis Martin</name>
-    </author>
-    <author>
-      <name>Lu Li</name>
-    </author>
-    <author>
-      <name>Luc Boudier</name>
-    </author>
-    <author>
-      <name>Lucas Fernandes Martins</name>
-    </author>
-    <author>
-      <name>Lucas Gestin</name>
-    </author>
-    <author>
-      <name>Lucas Mebille</name>
-    </author>
-    <author>
-      <name>Lucien Doustaly</name>
-    </author>
-    <author>
-      <name>Lucile Saulnier</name>
-    </author>
-    <author>
-      <name>Ludovic Ho Fuh</name>
-    </author>
-    <author>
-      <name>Luis Montero</name>
-    </author>
-    <author>
-      <name>Łukasz Borchmann</name>
-    </author>
-    <author>
-      <name>Maarten Buyl</name>
-    </author>
-    <author>
-      <name>Malik Hassan Raza</name>
-    </author>
-    <author>
-      <name>Manon Chossegros</name>
-    </author>
-    <author>
-      <name>Marcin Możejko</name>
-    </author>
-    <author>
-      <name>Margaret Jennings</name>
-    </author>
-    <author>
-      <name>Markus Hennerbichler</name>
-    </author>
-    <author>
-      <name>Martin Alexandre</name>
-    </author>
-    <author>
-      <name>Mathieu Poirée</name>
-    </author>
-    <author>
-      <name>Mathieu Schmitt</name>
-    </author>
-    <author>
-      <name>Mathilde Guillaumin</name>
-    </author>
-    <author>
-      <name>Mathis Felardos Saint Jean</name>
-    </author>
-    <author>
-      <name>Matthieu Dinot</name>
-    </author>
-    <author>
-      <name>Maurits Bleeker</name>
-    </author>
-    <author>
-      <name>Mauro Comi</name>
-    </author>
-    <author>
-      <name>Max Mynter</name>
-    </author>
-    <author>
-      <name>Maxim Hugo Berman</name>
-    </author>
-    <author>
-      <name>Maxime Darrin</name>
-    </author>
-    <author>
-      <name>Maxime Louis</name>
-    </author>
-    <author>
-      <name>Maximilian Augustin</name>
-    </author>
-    <author>
-      <name>Maximilian Müller</name>
-    </author>
-    <author>
-      <name>Mehdi Bouaziz</name>
-    </author>
-    <author>
-      <name>Melina Jingting binti Laimon</name>
-    </author>
-    <author>
-      <name>Mert Unsal</name>
-    </author>
-    <author>
-      <name>Mia Chiquier</name>
-    </author>
-    <author>
-      <name>Michael Pilcer</name>
-    </author>
-    <author>
-      <name>Michał Pietruszka</name>
-    </author>
-    <author>
-      <name>Michał Zając</name>
-    </author>
-    <author>
-      <name>Mickaël Seznec</name>
-    </author>
-    <author>
-      <name>Mikhail Biriuchinskii</name>
-    </author>
-    <author>
-      <name>Minh-Quang Pham</name>
-    </author>
-    <author>
-      <name>Minwoo Kang</name>
-    </author>
-    <author>
-      <name>Mircea Lica</name>
-    </author>
-    <author>
-      <name>Morgane Rivière</name>
-    </author>
-    <author>
-      <name>Namit Katariya</name>
-    </author>
-    <author>
-      <name>Nathan Bout</name>
-    </author>
-    <author>
-      <name>Nathan Grinsztajn</name>
-    </author>
-    <author>
-      <name>Nathan Simpson</name>
-    </author>
-    <author>
-      <name>Neeraj Aggarwal</name>
-    </author>
-    <author>
-      <name>Neil Ashton</name>
-    </author>
-    <author>
-      <name>Neil Mallinar</name>
-    </author>
-    <author>
-      <name>Nick Bührer</name>
-    </author>
-    <author>
-      <name>Nicolas Moreau</name>
-    </author>
-    <author>
-      <name>Nicolò Lucchesi</name>
-    </author>
-    <author>
-      <name>Nohé Hinniger-Foray</name>
-    </author>
-    <author>
-      <name>Ola Mysiak</name>
-    </author>
-    <author>
-      <name>Oliver Leicht</name>
-    </author>
-    <author>
-      <name>Olivier Bousquet</name>
-    </author>
-    <author>
-      <name>Olivier Koch</name>
-    </author>
-    <author>
-      <name>Parag Jain</name>
-    </author>
-    <author>
-      <name>Patricia Wang</name>
-    </author>
-    <author>
-      <name>Patrick Blies</name>
-    </author>
-    <author>
-      <name>Patrick von Platen</name>
-    </author>
-    <author>
-      <name>Patryk Saffer</name>
-    </author>
-    <author>
-      <name>Paul Jacob</name>
-    </author>
-    <author>
-      <name>Paul Teiletche</name>
-    </author>
-    <author>
-      <name>Paul Wambergue</name>
-    </author>
-    <author>
-      <name>Paula Kurylowicz</name>
-    </author>
-    <author>
-      <name>Pavankumar Reddy Muddireddy</name>
-    </author>
-    <author>
-      <name>Pavel Kuksa</name>
-    </author>
-    <author>
-      <name>Philippe Formont</name>
-    </author>
-    <author>
-      <name>Philippe Pinel</name>
-    </author>
-    <author>
-      <name>Philomène Chagniot</name>
-    </author>
-    <author>
-      <name>Pierre Stock</name>
-    </author>
-    <author>
-      <name>Pierre-André Savalle</name>
-    </author>
-    <author>
-      <name>Piotr Miłoś</name>
-    </author>
-    <author>
-      <name>Poojan Shah</name>
-    </author>
-    <author>
-      <name>Prateek Gupta</name>
-    </author>
-    <author>
-      <name>Pravesh Agrawal</name>
-    </author>
-    <author>
-      <name>Quentin Desreumaux</name>
-    </author>
-    <author>
-      <name>Quentin Selle</name>
-    </author>
-    <author>
-      <name>Quentin Torroba</name>
-    </author>
-    <author>
-      <name>Quentin Wargnier</name>
-    </author>
-    <author>
-      <name>Quercus Hernandez</name>
-    </author>
-    <author>
-      <name>Ram Ramrakhya</name>
-    </author>
-    <author>
-      <name>Randall Isenhour</name>
-    </author>
-    <author>
-      <name>Ranjit Parva</name>
-    </author>
-    <author>
-      <name>Raphaël Balouka</name>
-    </author>
-    <author>
-      <name>Raphael Rialland</name>
-    </author>
-    <author>
-      <name>Raul Perez Pelaez</name>
-    </author>
-    <author>
-      <name>Reinhard Sonnleitner</name>
-    </author>
-    <author>
-      <name>Rémi Delacourt</name>
-    </author>
-    <author>
-      <name>Richard Kurle</name>
-    </author>
-    <author>
-      <name>Rishi Shah</name>
-    </author>
-    <author>
-      <name>Rob Romijnders</name>
-    </author>
-    <author>
-      <name>Rohan Shah</name>
-    </author>
-    <author>
-      <name>Rohin Arora</name>
-    </author>
-    <author>
-      <name>Romain Réocreux</name>
-    </author>
-    <author>
-      <name>Romain Sauvestre</name>
-    </author>
-    <author>
-      <name>Roman Soletskyi</name>
-    </author>
-    <author>
-      <name>Ronan Riochet</name>
-    </author>
-    <author>
-      <name>Rosalie Millner</name>
-    </author>
-    <author>
-      <name>Samuel Barry</name>
-    </author>
-    <author>
-      <name>Samuel Belkadi</name>
-    </author>
-    <author>
-      <name>Samuel Humeau</name>
-    </author>
-    <author>
-      <name>Samuele Papa</name>
-    </author>
-    <author>
-      <name>Sanchit Gandhi</name>
-    </author>
-    <author>
-      <name>Sandeep Subramanian</name>
-    </author>
-    <author>
-      <name>Sandeep Suresh Cranganore</name>
-    </author>
-    <author>
-      <name>Sarthak Mittal</name>
-    </author>
-    <author>
-      <name>Saskia Marie Adaime</name>
-    </author>
-    <author>
-      <name>Scott Matthews</name>
-    </author>
-    <author>
-      <name>Sebastian Kaltenbach</name>
-    </author>
-    <author>
-      <name>Seungjae Jung</name>
-    </author>
-    <author>
-      <name>Shashwat Verma</name>
-    </author>
-    <author>
-      <name>Sherif Waly</name>
-    </author>
-    <author>
-      <name>Shrimai Prabhumoye</name>
-    </author>
-    <author>
-      <name>Shubham Gupta</name>
-    </author>
-    <author>
-      <name>Siddhant Ramesh Waghjale</name>
-    </author>
-    <author>
-      <name>Siddharth Gandhi</name>
-    </author>
-    <author>
-      <name>Simon Lepage</name>
-    </author>
-    <author>
-      <name>Siva Reddy Goli</name>
-    </author>
-    <author>
-      <name>Soham Ghosh</name>
-    </author>
-    <author>
-      <name>Sophie Marbach</name>
-    </author>
-    <author>
-      <name>Srijan Mishra</name>
-    </author>
-    <author>
-      <name>Stanislas Lange</name>
-    </author>
-    <author>
-      <name>Steve Hong</name>
-    </author>
-    <author>
-      <name>Sumukh Aithal</name>
-    </author>
-    <author>
-      <name>Szymon Antoniak</name>
-    </author>
-    <author>
-      <name>Tarun Kumar Vangani</name>
-    </author>
-    <author>
-      <name>Teddy Turquet</name>
-    </author>
-    <author>
-      <name>Teven Le Scao</name>
-    </author>
-    <author>
-      <name>Théo Cachet</name>
-    </author>
-    <author>
-      <name>Theo Simon Sorg</name>
-    </author>
-    <author>
-      <name>Thibaut Lavril</name>
-    </author>
-    <author>
-      <name>Thomas Chabal</name>
-    </author>
-    <author>
-      <name>Thomas Coste</name>
-    </author>
-    <author>
-      <name>Thomas Defard</name>
-    </author>
-    <author>
-      <name>Thomas Foubert</name>
-    </author>
-    <author>
-      <name>Thomas Loux</name>
-    </author>
-    <author>
-      <name>Thomas Robert</name>
-    </author>
-    <author>
-      <name>Thomas Wang</name>
-    </author>
-    <author>
-      <name>Tiancheng Chen</name>
-    </author>
-    <author>
-      <name>Tim Lawson</name>
-    </author>
-    <author>
-      <name>Tim Wallis</name>
-    </author>
-    <author>
-      <name>Tobias Kronlachner</name>
-    </author>
-    <author>
-      <name>Tom Bewley</name>
-    </author>
-    <author>
-      <name>Tom Edwards</name>
-    </author>
-    <author>
-      <name>Triantafyllos Afouras</name>
-    </author>
-    <author>
-      <name>Tuhin Das</name>
-    </author>
-    <author>
-      <name>Tyler Wang</name>
-    </author>
-    <author>
-      <name>Udit Saxena</name>
-    </author>
-    <author>
-      <name>Ulrick Blé</name>
-    </author>
-    <author>
-      <name>Umar Jamil</name>
-    </author>
-    <author>
-      <name>Valentin Macé</name>
-    </author>
-    <author>
-      <name>Van Phung</name>
-    </author>
-    <author>
-      <name>Vibha Masti</name>
-    </author>
-    <author>
-      <name>Victor Jouault</name>
-    </author>
-    <author>
-      <name>Victor Letzelter</name>
-    </author>
-    <author>
-      <name>Victor Paltz</name>
-    </author>
-    <author>
-      <name>Victor Poucheret</name>
-    </author>
-    <author>
-      <name>Vincent Maladière</name>
-    </author>
-    <author>
-      <name>Vincent Pfister</name>
-    </author>
-    <author>
-      <name>Virgile Richard</name>
-    </author>
-    <author>
-      <name>Vladislav Bataev</name>
-    </author>
-    <author>
-      <name>Wassim Bouaziz</name>
-    </author>
-    <author>
-      <name>Wen Ding Li</name>
-    </author>
-    <author>
-      <name>Will Flanagan</name>
-    </author>
-    <author>
-      <name>William Havard</name>
-    </author>
-    <author>
-      <name>William Marshall</name>
-    </author>
-    <author>
-      <name>Witold Jędrzejewski</name>
-    </author>
-    <author>
-      <name>Xiaofei Luo</name>
-    </author>
-    <author>
-      <name>Xing Han Lu</name>
-    </author>
-    <author>
-      <name>Xinghui Li</name>
-    </author>
-    <author>
-      <name>Xingran Guo</name>
-    </author>
-    <author>
-      <name>Xinyu Yang</name>
-    </author>
-    <author>
-      <name>Xuanyu Zhang</name>
-    </author>
-    <author>
-      <name>Yann Dreze</name>
-    </author>
-    <author>
-      <name>Yann Viegas</name>
-    </author>
-    <author>
-      <name>Yannic Neuhaus</name>
-    </author>
-    <author>
-      <name>Yassine El Ouahidi</name>
-    </author>
-    <author>
-      <name>Yassine Turki</name>
-    </author>
-    <author>
-      <name>Yassir Bendou</name>
-    </author>
-    <author>
-      <name>Yessin Moakher</name>
-    </author>
-    <author>
-      <name>Yi He</name>
-    </author>
-    <author>
-      <name>Yi Xu</name>
-    </author>
-    <author>
-      <name>Yihan Wang</name>
-    </author>
-    <author>
-      <name>Yimu Pan</name>
-    </author>
-    <author>
-      <name>Yuying Zhu</name>
-    </author>
-    <author>
-      <name>Yves Martin</name>
-    </author>
-    <author>
-      <name>Zaccharie Ramzi</name>
-    </author>
-    <author>
-      <name>Zhenlin Xu</name>
-    </author>
-    <author>
-      <name>Zsófia Csákány</name>
-    </author>
-    <category term="video-retrieval" label="Video &amp; Text-Video Retrieval" />
-    <summary type="text">Embedding images, videos and text in a shared space enables retrieval, curation and zero-shot classification over large media collections. Real collections are heterogeneous, with images and videos across a wide range of resolutions and descriptions that can be long and multilingual. Yet, no compact open model excels at both retrieval and classification across this full range. We introduce Clipstral, a 1.2B open-weight dual encoder built for this setting. The vision tower is a vision transformer that can process images at their native resolution and aspect ratio, and extends to video through a lightweight spatio-temporal encoder that attends jointly to the patch tokens of all frames; the text tower embeds text of any length in many languages. Under one zero-shot protocol covering 37 image and video benchmarks at four resolutions, we compare Clipstral with 13 open-weight encoders up to 4B parameters. Clipstral is the strongest image and video retriever, leading on long-caption and multilingual retrieval, and ranks second on image and video classification, behind models 1.7-2x larger. Accuracy holds across all tested resolutions (224-1036 px), and the model pushes the accuracy-size Pareto frontier for image and video classification and retrieval. We also introduce V*-classification, a zero-shot benchmark of small details in native high-resolution images. On full images, every evaluated model scores within 10 points of chance on this benchmark, exposing fine-detail recognition as an open problem. The model weights, inference code and benchmark are released under an open license.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.40191</id>
-    <title>Diagnose, Then Correct: Training-Free Post-Processing for Cross-View Geo-Localization</title>
-    <link href="https://arxiv.org/abs/2611.40191" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.40191" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Yehong Jiang</name>
-    </author>
-    <author>
-      <name>Wilson Cao</name>
-    </author>
-    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
-    <summary type="text">Cross-view geo-localization estimates location by matching drone images to satellite maps. We show that training-free post-processing recovers substantial retrieval accuracy from frozen, task-trained encoders. Guided by descriptor measurements, GeoLIFT uses the established corrections of principal component analysis whitening to reweight the feature metric, multi-view averaging to stabilize the query descriptor, and Sinkhorn normalization to rebalance gallery scores. Matched validation-selected single-image ablations with frozen Sample4Geo on University-1652 show that whitening and Sinkhorn jointly recover 150 matches that neither recovers alone. One setting selected using held-out SUES-200 training-location correspondences improves Recall@1 for single-image queries scored in batches by 5.3 to 12.1 percentage points over raw cosine retrieval across four altitudes, with whitening accounting for most of this SUES-200 single-image gain, and also improves University-1652 retrieval. In an exploratory comparison using 54 candidate views per known building, whitening and mean fusion on MobileGeo features achieve 97.57% Recall@1 versus 97.15% for its published information-based view selection and weighting, with independent-query scoring. Whitening also improves real-flight localization, and controlled building visits show that queries from previously visited locations can improve scoring of subsequent queries.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.40064</id>
-    <title>Fast Diverse Nearest Neighbor Search</title>
-    <link href="https://arxiv.org/abs/2611.40064" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.40064" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-29T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Justin Y. Chen</name>
-    </author>
-    <author>
-      <name>Soham Naganwashi</name>
-    </author>
-    <author>
-      <name>Shenghao Xie</name>
-    </author>
-    <author>
-      <name>Haike Xu</name>
-    </author>
-    <author>
-      <name>Alan Zhou</name>
-    </author>
-    <author>
-      <name>Samson Zhou</name>
-    </author>
-    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
-    <summary type="text">In the $k$-diverse nearest neighbor search problem, the input is a dataset in which each point is assigned a color, and given a query $q$, the goal is to retrieve $k$ approximate nearest neighbors with distinct colors. This color diversity metric is essential for information retrieval tasks where results are required to have different categories, e.g., recommending products from different sellers. Previous state-of-the-art solution by Anand et al. [ICML 2025] constructs a diversity-aware graph to meet this requirement. However, they suffer from an $\mathcal{O}(k^2)$ multiplicative query time overhead, creating a computational bottleneck when $k$ is large. To break this barrier, we propose a novel color bucketing framework that selects a subset of colors in each bucket and instantiates an independent approximate nearest neighbor search algorithm on the corresponding points. Inspired by group testing, we provide a randomized color sampling scheme that achieves an $\mathcal{O}\left(k^{1-\frac{1}{c^2}-o(1)}\log k\right)$ overhead in Euclidean spaces and an $\mathcal{O}\left(k \log k\right)$ overhead in general metric spaces, where $c$ is the approximation factor, reducing a factor of $k$. In addition, the space usage to store the data structure matches or improves upon prior methods. Empirical results on semi-synthetic and real-world datasets demonstrate that our approach achieves significantly faster search times and higher recall compared to state-of-the-art diversity search baselines. Abstract shortened to meet arXiv requirements.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.39866</id>
-    <title>FAIRP: Fidelity-Aware Image-Only Retrieval Poisoning in Multimodal RAG</title>
-    <link href="https://arxiv.org/abs/2611.39866" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.39866" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-29T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Shuo Ju</name>
-    </author>
-    <author>
-      <name>Huashan Chen</name>
-    </author>
-    <author>
-      <name>Haotang Li</name>
-    </author>
-    <author>
-      <name>Kebin Peng</name>
-    </author>
-    <author>
-      <name>Feng Liu</name>
-    </author>
-    <author>
-      <name>Sen He</name>
-    </author>
-    <author>
-      <name>Han Xu</name>
-    </author>
-    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
-    <category term="visual-document-retrieval-rag" label="Visual Document Retrieval &amp; Multimodal RAG" />
-    <summary type="text">Existing knowledge base (KB) poisoning attacks on multimodal retrieval-augmented generation (RAG) typically rely on attacker-crafted misleading text or images designed around predefined outputs. We propose FAIRP (Fidelity-Aware Image-only Retrieval Poisoning), an image-only poisoning framework that manipulates retrieval without controlling paired text, specifying target answers, or using gradients from the downstream vision-language model (VLM). Starting from images unrelated to the query, the attacker optimizes pixel perturbations to improve their retrieval rankings; after submission, the KB automatically generates paired text through the normal ingestion process. The resulting image-text records compete with existing records for retrieval, alter evidence selection, and turn correct Clean-RAG answers into incorrect ones, while the original KB records and all model parameters remain unchanged. We evaluate our method on InfoSeek using three retrievers under three retrieval configurations and four VLMs, achieving average ASRs of 77.6% and 51.6% for fixed-query and category-shared attacks, respectively. Experiments with two models, each serving as both the retriever and captioner, demonstrate that our attack can manipulate retrieval while preserving caption fidelity, revealing differences in task-specific visual feature utilization. Further analyses examine attack effectiveness through question reformulation, transferability, and ablation studies.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.39273</id>
-    <title>Convergence of Hybrid Visual Servoing as a Gradient Flow: Weight Thresholds and Certified Regions of Attraction</title>
-    <link href="https://arxiv.org/abs/2611.39273" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.39273" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-29T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>A. H. Abdul Hafez</name>
-    </author>
-    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
-    <summary type="text">Hybrid visual servoing adds a weighted pose error to the image error and avoids image-based local minima in practice, yet no guarantee states from where it converges. With a smooth rotation error, the hybrid law is a gradient flow for every weight, with a nondegenerate goal that, for topological reasons, cannot be globally attractive. In five benchmark geometries, every spurious critical point found above the fold of the image-based minima is a saddle near 180 degrees. We prove an explicit weight threshold for any geometry and certify the folds by interval arithmetic; of 496 random geometries, only six had an identified fold above 0.1. Below the level needed to approach an object point, we prove convergence from sublevel sets free of spurious critical points, and a six-dimensional computer-assisted proof certifies such sets for all five geometries; at unit weight their certified pure-rotation radii range from 13.93 to 35.61 degrees. A barrier in the potential guarantees visibility and convergence under a numerically verified hypothesis. Of 2600 simulated robot-in-the-loop runs of the smooth hybrid law, 2438 converged without feature loss, ending within 1.76 mm and 0.48 degrees of the goal, and 162 reached a joint limit; position-based servoing lost features in 24 runs.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.39198</id>
-    <title>PoTAS: Post-hoc Tail Alignment of Similarity Scores for Embedding Compatibility with Mixed Databases</title>
-    <link href="https://arxiv.org/abs/2611.39198" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.39198" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-29T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Jaeseok Byun</name>
-    </author>
-    <author>
-      <name>Joonyoung Chang</name>
-    </author>
-    <author>
-      <name>Taesup Moon</name>
-    </author>
-    <category term="visual-document-retrieval-rag" label="Visual Document Retrieval &amp; Multimodal RAG" />
-    <summary type="text">Upgrading embedding models in deployed retrieval systems often requires costly re-embedding of the entire gallery due to embedding incompatibility. Backward-compatible methods enable new queries to retrieve old embeddings, but gradual migration results in mixed databases requiring retrieval results from old and new embeddings to be combined. We find that mismatched similarity score distributions make this combination challenging in realistic cross-model, cross-modal upgrades. To address this, we propose PoTAS, a post-hoc framework that aligns the high-score tails governing retrieval result merging without retraining either embedding backbone. It combines tail-matched calibration (TMC), which aligns score tails at partition-size-aware depths without training or reference data, with tail-focused hard-negative refinement (THN), which refines the backward adapter using high-scoring negatives. Across image-text and visual document retrieval, diverse model upgrades, and multiple adapter-based backward-compatible methods, PoTAS is the only approach that, on average, consistently outperforms the old model from the onset of migration, surpassing all baselines by substantial margins with minimal computational overhead.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.38924</id>
-    <title>Where or Who? Photographer Leakage Flips Visual Geolocation Rankings</title>
-    <link href="https://arxiv.org/abs/2611.38924" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.38924" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-28T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Yukun Jiang</name>
-    </author>
-    <author>
-      <name>Yage Zhang</name>
-    </author>
-    <author>
-      <name>Mingjie Li</name>
-    </author>
-    <author>
-      <name>Yang Zhang</name>
-    </author>
-    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
-    <summary type="text">Visual geolocation benchmarks measure whether a model can infer where a photo was taken, a capability that powers applications and threatens location privacy. However, we find that most of them also reward recognizing who took the photo. Specifically, in these benchmarks, 55.95% to 98.24% of test images come from photographers who also appear in the reference data (training and retrieval images). To measure this photographer leakage, we build photographer-disjoint reference data for OpenStreetView-5M (OSV-5M) and YFCC4k, each with a size-matched random control. On OSV-5M, separating photographers lowers the country accuracy of three methods spanning generation, retrieval, and classification by 26.62% to 39.01% relative to the control, whereas the control itself changes it by at most 1.24%. As a result, rankings flip on both benchmarks, as the previously top-ranked methods (PLONK and GeoRanker) fall to fourth and third, respectively, while two zero-shot vision-language models rise to first and second. Moreover, attribution shows that the analyzed retrieval methods prefer images of the query's own photographer over other photographers' images with the same DINOv2 similarity and distance. Hence, standard benchmark rankings partly reflect who took a photo rather than where it was taken, which misleads model selection and understates the location privacy risk of zero-shot vision-language models relative to specialized methods. To support geolocation evaluation without photographer leakage, we release photographer-disjoint benchmark (WoW-PD) splits (https://huggingface.co/datasets/TrustAIRLab/WoW-PD ).</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2611.38913</id>
-    <title>MAP-Bench: Benchmarking Cross-Model Analytical Pipelines in Multi-Model Database Systems</title>
-    <link href="https://arxiv.org/abs/2611.38913" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2611.38913" rel="related" type="application/pdf" title="PDF" />
-    <link href="https://github.com/user-kk/MAP-Bench" rel="related" title="Code" />
-    <published>2026-11-28T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Yuhan He</name>
-    </author>
-    <author>
-      <name>Tiezheng Nie</name>
-    </author>
-    <author>
-      <name>Zihao Wen</name>
-    </author>
-    <author>
-      <name>Zhenyu Gou</name>
-    </author>
-    <author>
-      <name>Derong Shen</name>
-    </author>
-    <author>
-      <name>Yue Kou</name>
-    </author>
-    <author>
-      <name>Sheng Wang</name>
-    </author>
-    <author>
-      <name>Jiaheng Lu</name>
-    </author>
-    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
-    <summary type="text">Multi-model database systems are evolving to natively support relational, document, graph, and increasingly vector data. This trend is driven by applications like Retrieval-Augmented Generation (RAG), which require cross-model analytical pipelines. However, existing multi-model benchmarks lack vector integration, rely on synthetic data struggling to preserve cross-model semantic consistency, and organize workloads by application domains rather than execution characteristics. To bridge this gap, we present MAP-Bench, a benchmark for cross-model analytical pipelines over these data models. Derived from OpenAlex, an open scholarly dataset, MAP-Bench offers a semantically consistent dataset where entities are coherently represented across models and linked via global identifiers. Its workload suite organizes queries into four execution patterns, including hybrid-lookup, attribute-aggregation, vector-similarity, and graph-traversal to reflect realistic analytical workflows. Beyond latency, MAP-Bench also evaluates resource usage and query complexity. Results show that pattern-oriented workloads reveal distinct performance bottlenecks related to join strategies, parallelism, vector search placement, and graph traversal mechanisms. No single system dominates across all patterns, while polyglot orchestration requires an estimated 2-4 times the query-writing effort of unified multi-model query languages.</summary>
   </entry>
 </feed>
